@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anime Analytics — Industry Intelligence Platform</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="brand">
+      <div class="brand-badge">AA</div>
+      <span>Anime Analytics 🔥</span>
+    </div>
+    <div class="nav-links">
+      <a class="nav-link active" href="index.html">Executive Overview</a>
+      <a class="nav-link" href="dashboard.html">Interactive Dashboard</a>
+      <a class="btn-primary" href="dashboard.html">Launch Explorer &rarr;</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="hero">
+      <span class="hero-tag">End-to-End Data Analytics &amp; BI Platform</span>
+      <h1>Anime Industry Intelligence &amp; Catalog Strategy</h1>
+      <p>
+        Comprehensive statistical, diagnostic, and machine-learning evaluation of
+        <strong id="heroRawCount">19,311</strong> raw catalog records deduplicated to
+        <strong id="heroUniqueCount">16,216</strong> unique anime titles across
+        <strong id="heroGenreCount">43</strong> genres. Built to uncover rating drivers,
+        hidden-gem acquisition targets, episode-format ROI, and multi-decade market shifts.
+      </p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="dashboard.html">Open Interactive Dashboard</a>
+        <a class="btn-secondary" href="#visual-gallery">View Analytical Charts</a>
+      </div>
+    </section>
+
+    <section class="kpi-grid" id="overviewKpis">
+      <div class="kpi-card">
+        <div class="kpi-label">Unique Anime Catalog</div>
+        <div class="kpi-value" id="kpiTotal">—</div>
+        <div class="kpi-sub" id="kpiDedupSub">Deduplicated by UID</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Mean / Median Score</div>
+        <div class="kpi-value" id="kpiScore">—</div>
+        <div class="kpi-sub" id="kpiScoredCount">Scored titles</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Total Community Members</div>
+        <div class="kpi-value" id="kpiMembers">—</div>
+        <div class="kpi-sub" id="kpiMedMembers">Median members/title</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Hidden Gems Identified</div>
+        <div class="kpi-value" id="kpiHiddenGems">—</div>
+        <div class="kpi-sub">Top-quartile score, lower hype</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Historical Coverage</div>
+        <div class="kpi-value" id="kpiYearSpan">—</div>
+        <div class="kpi-sub" id="kpiGenres">Distinct genres</div>
+      </div>
+    </section>
+
+    <div class="section-header">
+      <h2>Analytical Architecture &amp; Key Findings</h2>
+      <span>Grounded in actual statistical &amp; ML pipeline outputs</span>
+    </div>
+
+    <section class="grid-3">
+      <div class="card">
+        <div class="card-title">1. Data Quality &amp; Deduplication</div>
+        <p class="card-subtitle" id="findingCleaning">
+          Audit of raw scraping snapshots and missingness patterns.
+        </p>
+      </div>
+      <div class="card">
+        <div class="card-title">2. Popularity vs. Critical Score</div>
+        <p class="card-subtitle" id="findingCorr">
+          Spearman correlation &amp; quadrant divergence findings.
+        </p>
+      </div>
+      <div class="card">
+        <div class="card-title">3. Predictive &amp; Cluster Modeling</div>
+        <p class="card-subtitle" id="findingModel">
+          Regression benchmarks &amp; K-Means anime archetypes.
+        </p>
+      </div>
+    </section>
+
+    <div class="section-header" id="visual-gallery">
+      <h2>Publication-Grade Visual Insights</h2>
+      <span>Click any chart to inspect full resolution</span>
+    </div>
+
+    <section class="gallery-grid" id="chartGallery">
+      <article class="gallery-card" data-chart="assets/charts/01_score_distribution.png" data-title="Score Distribution">
+        <img src="assets/charts/01_score_distribution.png" alt="Score Distribution" />
+        <div class="gallery-card-body">
+          <h3>01. Score Distribution</h3>
+          <p>Histogram &amp; KDE across all scored titles with mean and median benchmarks.</p>
+        </div>
+      </article>
+      <article class="gallery-card" data-chart="assets/charts/02_top_genres_supply_vs_quality.png" data-title="Top Genres: Supply vs Quality">
+        <img src="assets/charts/02_top_genres_supply_vs_quality.png" alt="Top Genres Supply vs Quality" />
+        <div class="gallery-card-body">
+          <h3>02. Genre Supply vs. Quality</h3>
+          <p>Volume saturation compared against mean critical score across top 15 genres.</p>
+        </div>
+      </article>
+      <article class="gallery-card" data-chart="assets/charts/03_popularity_vs_score_quadrants.png" data-title="Popularity vs Score Quadrants">
+        <img src="assets/charts/03_popularity_vs_score_quadrants.png" alt="Popularity vs Score Quadrants" />
+        <div class="gallery-card-body">
+          <h3>03. Strategic Quadrants</h3>
+          <p>Log community members vs. score separating Blockbusters and Hidden Gems.</p>
+        </div>
+      </article>
+      <article class="gallery-card" data-chart="assets/charts/04_episode_tier_performance.png" data-title="Episode Format Performance">
+        <img src="assets/charts/04_episode_tier_performance.png" alt="Episode Tier Performance" />
+        <div class="gallery-card-body">
+          <h3>04. Episode Format ROI</h3>
+          <p>Score distribution and median engagement across 1-cour, 2-cour, movies, and long series.</p>
+        </div>
+      </article>
+      <article class="gallery-card" data-chart="assets/charts/05_decade_industry_evolution.png" data-title="Industry Evolution (1965–2019)">
+        <img src="assets/charts/05_decade_industry_evolution.png" alt="Industry Evolution" />
+        <div class="gallery-card-body">
+          <h3>05. Multi-Decade Evolution</h3>
+          <p>Annual anime output growth alongside average rating trends over five decades.</p>
+        </div>
+      </article>
+      <article class="gallery-card" data-chart="assets/charts/06_correlation_heatmap.png" data-title="Spearman Correlation Matrix">
+        <img src="assets/charts/06_correlation_heatmap.png" alt="Correlation Heatmap" />
+        <div class="gallery-card-body">
+          <h3>06. Correlation Matrix</h3>
+          <p>Spearman rank correlations across score, members, episodes, popularity, and synopsis depth.</p>
+        </div>
+      </article>
+      <article class="gallery-card" data-chart="assets/charts/07_seasonal_release_patterns.png" data-title="Seasonal Premiere Patterns">
+        <img src="assets/charts/07_seasonal_release_patterns.png" alt="Seasonal Release Patterns" />
+        <div class="gallery-card-body">
+          <h3>07. Broadcast Season Cadence</h3>
+          <p>Comparing Winter, Spring, Summer, and Fall premiere volume and community traction.</p>
+        </div>
+      </article>
+      <article class="gallery-card" data-chart="assets/charts/08_kmeans_anime_archetypes.png" data-title="K-Means Anime Archetypes">
+        <img src="assets/charts/08_kmeans_anime_archetypes.png" alt="K-Means Archetypes" />
+        <div class="gallery-card-body">
+          <h3>08. K-Means Archetypes (PCA)</h3>
+          <p>Unsupervised clustering projecting distinct catalog archetypes into 2D PCA space.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="chartModal">
+    <div class="modal" style="max-width: 960px;">
+      <div class="modal-header">
+        <h3 id="chartModalTitle">Chart Preview</h3>
+        <button class="btn-secondary" id="closeChartModal">Close</button>
+      </div>
+      <img id="chartModalImg" src="" alt="Chart Preview" style="width:100%; border-radius: 10px; background:#fff;" />
+    </div>
+  </div>
+
+  <footer class="footer">
+    Anime Analytics &middot; End-to-End Python Data Pipeline &amp; Interactive BI Dashboard
+  </footer>
+
+  <script src="js/dashboard_data.js"></script>
+  <script>
+    (function () {
+      const data = window.ANIME_DASHBOARD_DATA;
+      if (!data) return;
+      const { kpis } = data.descriptive;
+      const audit = data.cleaning_audit;
+      const stat = data.statistical;
+
+      document.getElementById('heroRawCount').textContent = audit.raw_rows.toLocaleString();
+      document.getElementById('heroUniqueCount').textContent = kpis.total_unique_anime.toLocaleString();
+      document.getElementById('heroGenreCount').textContent = kpis.unique_genres;
+
+      document.getElementById('kpiTotal').textContent = kpis.total_unique_anime.toLocaleString();
+      document.getElementById('kpiDedupSub').textContent =
+        `${audit.uid_duplicate_rows_removed.toLocaleString()} duplicate rows resolved`;
+      document.getElementById('kpiScore').textContent = `${kpis.mean_score} / ${kpis.median_score}`;
+      document.getElementById('kpiScoredCount').textContent =
+        `${kpis.scored_anime_count.toLocaleString()} scored titles`;
+      document.getElementById('kpiMembers').textContent =
+        `${(kpis.total_members_sum / 1e6).toFixed(1)}M`;
+      document.getElementById('kpiMedMembers').textContent =
+        `Median: ${kpis.median_members.toLocaleString()} / title`;
+      document.getElementById('kpiHiddenGems').textContent =
+        kpis.hidden_gems_count.toLocaleString();
+      document.getElementById('kpiYearSpan').textContent =
+        `${kpis.year_min}–${kpis.year_max}`;
+      document.getElementById('kpiGenres').textContent =
+        `${kpis.unique_genres} distinct genres`;
+
+      document.getElementById('findingCleaning').textContent =
+        `Removed ${audit.uid_duplicate_rows_removed.toLocaleString()} duplicate UID rows (including ${audit.conflicting_snapshot_rows} multi-snapshot drift records) and preserved ${kpis.total_unique_anime.toLocaleString()} unique titles with explicit missingness flags.`;
+
+      const topCorr = stat.score_correlations.find((c) => c.feature === 'log_members');
+      document.getElementById('findingCorr').textContent =
+        `Community size (log_members) exhibits Spearman rho = ${topCorr ? topCorr.spearman_rho : 'N/A'} with score, leaving ${kpis.hidden_gems_count.toLocaleString()} high-rated Hidden Gems outside the top-quartile visibility tier.`;
+
+      const rf = stat.regression_results.models.random_forest;
+      document.getElementById('findingModel').textContent =
+        `Random Forest achieves R² = ${rf.r2} (RMSE ${rf.rmse}) predicting score from catalog metadata; K-Means identifies ${stat.clustering_results.selected_k} distinct structural archetypes.`;
+
+      const modal = document.getElementById('chartModal');
+      const modalImg = document.getElementById('chartModalImg');
+      const modalTitle = document.getElementById('chartModalTitle');
+      document.querySelectorAll('.gallery-card').forEach((card) => {
+        card.addEventListener('click', () => {
+          modalImg.src = card.dataset.chart;
+          modalTitle.textContent = card.dataset.title;
+          modal.classList.add('open');
+        });
+      });
+      document.getElementById('closeChartModal').addEventListener('click', () => {
+        modal.classList.remove('open');
+      });
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) modal.classList.remove('open');
+      });
+    })();
+  </script>
+</body>
+</html>

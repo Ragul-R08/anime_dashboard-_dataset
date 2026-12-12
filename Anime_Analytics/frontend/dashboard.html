@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anime Analytics — Interactive BI Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="brand">
+      <div class="brand-badge">AA</div>
+      <span>Anime Analytics</span>
+    </div>
+    <div class="nav-links">
+      <a class="nav-link" href="index.html">Executive Overview</a>
+      <a class="nav-link active" href="dashboard.html">Interactive Dashboard</a>
+      <button class="btn-secondary" id="exportCsvBtn">Export Filtered CSV</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="filter-bar">
+      <div class="filter-group">
+        <label for="searchInput">Search Title / Synopsis</label>
+        <input type="text" id="searchInput" placeholder="e.g. Fullmetal, Cyberpunk, Sports..." />
+      </div>
+      <div class="filter-group">
+        <label for="genreSelect">Genre</label>
+        <select id="genreSelect"><option value="ALL">All Genres (43)</option></select>
+      </div>
+      <div class="filter-group">
+        <label for="decadeSelect">Decade</label>
+        <select id="decadeSelect"><option value="ALL">All Decades</option></select>
+      </div>
+      <div class="filter-group">
+        <label for="episodeSelect">Episode Format</label>
+        <select id="episodeSelect"><option value="ALL">All Formats</option></select>
+      </div>
+      <div class="filter-group">
+        <label for="quadrantSelect">Strategic Quadrant</label>
+        <select id="quadrantSelect">
+          <option value="ALL">All Quadrants</option>
+          <option value="Blockbuster">Blockbuster</option>
+          <option value="Hidden Gem">Hidden Gem</option>
+          <option value="Mainstream Polarizer">Mainstream Polarizer</option>
+          <option value="Long-Tail Niche">Long-Tail Niche</option>
+          <option value="Unscored">Unscored</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="adultSelect">Content Segment</label>
+        <select id="adultSelect">
+          <option value="ALL">Full Catalog</option>
+          <option value="MAINSTREAM">Mainstream (Excl. Hentai)</option>
+          <option value="HENTAI">Hentai Only</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="minScoreRange">Min Score: <span id="minScoreLabel">0.0</span></label>
+        <input type="range" id="minScoreRange" min="0" max="9" step="0.5" value="0" />
+      </div>
+      <div class="filter-actions">
+        <button class="btn-secondary" id="resetFiltersBtn">Reset Filters</button>
+      </div>
+    </section>
+
+    <section class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-label">Filtered Titles</div>
+        <div class="kpi-value" id="dashTotal">—</div>
+        <div class="kpi-sub" id="dashShare">of catalog</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Mean / Median Score</div>
+        <div class="kpi-value" id="dashScore">—</div>
+        <div class="kpi-sub" id="dashScoredSub">Scored subset</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Median Members</div>
+        <div class="kpi-value" id="dashMedMembers">—</div>
+        <div class="kpi-sub" id="dashTotalMembers">Total reach</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Hidden Gems</div>
+        <div class="kpi-value" id="dashHiddenGems">—</div>
+        <div class="kpi-sub" id="dashBlockbusters">Blockbusters</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Leading Genre</div>
+        <div class="kpi-value" id="dashTopGenre" style="font-size:1.35rem;">—</div>
+        <div class="kpi-sub" id="dashTopGenreSub">Most frequent tag</div>
+      </div>
+    </section>
+
+    <section class="grid-2">
+      <div class="card">
+        <div class="card-title">Score Distribution (Filtered Selection)</div>
+        <div class="card-subtitle">Frequency of critical ratings across 0.5-point intervals</div>
+        <div class="chart-box"><canvas id="scoreChart"></canvas></div>
+      </div>
+      <div class="card">
+        <div class="card-title">Top Genres: Volume vs. Mean Score</div>
+        <div class="card-subtitle">Catalog supply compared against average score for top 12 genres</div>
+        <div class="chart-box"><canvas id="genreChart"></canvas></div>
+      </div>
+      <div class="card">
+        <div class="card-title">Audience Size vs. Score (Strategic Quadrants)</div>
+        <div class="card-subtitle">Log10 community members vs. score (click any point to inspect title)</div>
+        <div class="chart-box"><canvas id="quadrantChart"></canvas></div>
+      </div>
+      <div class="card">
+        <div class="card-title">Episode Format Performance</div>
+        <div class="card-subtitle">Mean critical score &amp; title count by broadcast format tier</div>
+        <div class="chart-box"><canvas id="episodeChart"></canvas></div>
+      </div>
+      <div class="card">
+        <div class="card-title">Historical Release Volume &amp; Quality Trend</div>
+        <div class="card-subtitle">Annual output vs. mean score (1970–2020)</div>
+        <div class="chart-box"><canvas id="trendChart"></canvas></div>
+      </div>
+      <div class="card">
+        <div class="card-title">Broadcast Season Performance</div>
+        <div class="card-subtitle">Premiere volume and median community members across seasons</div>
+        <div class="chart-box"><canvas id="seasonChart"></canvas></div>
+      </div>
+    </section>
+
+    <div class="section-header">
+      <h2>Statistical Inference &amp; ML Model Summary</h2>
+      <span>Pre-computed across the full deduplicated catalog</span>
+    </div>
+
+    <section class="grid-3" id="statSummaryCards">
+      <div class="card">
+        <div class="card-title">Top Spearman Correlations w/ Score</div>
+        <div id="corrList" class="card-subtitle" style="margin-bottom:0;"></div>
+      </div>
+      <div class="card">
+        <div class="card-title">Non-Parametric Hypothesis Tests</div>
+        <div id="hypoList" class="card-subtitle" style="margin-bottom:0;"></div>
+      </div>
+      <div class="card">
+        <div class="card-title">Regression &amp; K-Means Archetypes</div>
+        <div id="mlList" class="card-subtitle" style="margin-bottom:0;"></div>
+      </div>
+    </section>
+
+    <div class="section-header">
+      <h2>Catalog Explorer</h2>
+      <span id="tableCountLabel">Showing titles</span>
+    </div>
+
+    <section class="card">
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th data-sort="t">Title</th>
+              <th data-sort="s">Score</th>
+              <th data-sort="w">Weighted</th>
+              <th data-sort="m">Members</th>
+              <th data-sort="p">Pop. Rank</th>
+              <th data-sort="e">Episodes</th>
+              <th data-sort="y">Year</th>
+              <th data-sort="q">Quadrant</th>
+              <th>Genres</th>
+            </tr>
+          </thead>
+          <tbody id="catalogTableBody"></tbody>
+        </table>
+      </div>
+      <div class="pagination">
+        <div id="pageInfo">Page 1 of 1</div>
+        <div class="filter-actions">
+          <button class="btn-secondary" id="prevPageBtn">&larr; Previous</button>
+          <button class="btn-secondary" id="nextPageBtn">Next &rarr;</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="detailModal">
+    <div class="modal">
+      <div class="modal-header">
+        <div>
+          <h3 id="modalTitle">Anime Title</h3>
+          <small id="modalMetaLine" style="color: var(--text-secondary);"></small>
+        </div>
+        <button class="btn-secondary" id="closeModalBtn">Close</button>
+      </div>
+      <div class="modal-body">
+        <img id="modalPoster" class="modal-poster" src="" alt="Poster" />
+        <div class="modal-meta">
+          <div class="stats-list" id="modalStats"></div>
+          <div id="modalGenres" style="margin-bottom: 0.85rem;"></div>
+          <p id="modalSynopsis" style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 1rem;"></p>
+          <a id="modalLink" class="btn-primary" href="#" target="_blank" rel="noopener noreferrer">View on MyAnimeList &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    Anime Analytics Interactive BI Dashboard &middot; Grounded in Deduplicated Catalog Data
+  </footer>
+
+  <script src="js/dashboard_data.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

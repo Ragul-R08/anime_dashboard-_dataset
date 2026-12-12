@@ -1,0 +1,4089 @@
+{
+  "cleaning_audit": {
+    "raw_rows": 19311,
+    "raw_columns": 12,
+    "exact_duplicate_rows": 2943,
+    "uid_duplicate_rows_removed": 3095,
+    "conflicting_snapshot_rows": 304,
+    "clean_rows": 16216,
+    "distinct_uids": 16216,
+    "empty_genre_entries": 75,
+    "invalid_domain_values": {
+      "non_positive_episodes": 0,
+      "non_positive_score": 0,
+      "non_positive_members": 0,
+      "non_positive_popularity": 0,
+      "non_positive_ranked": 0
+    },
+    "raw_null_counts": {
+      "uid": 0,
+      "title": 0,
+      "synopsis": 975,
+      "genre": 0,
+      "aired": 0,
+      "episodes": 706,
+      "members": 0,
+      "popularity": 0,
+      "ranked": 3212,
+      "score": 579,
+      "img_url": 180,
+      "link": 0
+    },
+    "clean_null_counts": {
+      "uid": 0,
+      "title": 0,
+      "synopsis": 0,
+      "genre": 0,
+      "aired": 0,
+      "episodes": 492,
+      "members": 0,
+      "popularity": 0,
+      "ranked": 1663,
+      "score": 341,
+      "img_url": 165,
+      "link": 0,
+      "genre_list": 0,
+      "genres_pipe": 0,
+      "genre_count": 0,
+      "is_scored": 0,
+      "is_ranked": 0,
+      "has_episodes": 0,
+      "has_synopsis": 0,
+      "has_img_url": 0,
+      "aired_available": 0
+    }
+  },
+  "descriptive": {
+    "kpis": {
+      "total_unique_anime": 16216,
+      "scored_anime_count": 15875,
+      "ranked_anime_count": 14553,
+      "total_members_sum": 447430174,
+      "mean_score": 6.346,
+      "median_score": 6.37,
+      "score_q75": 7.04,
+      "median_members": 1839,
+      "members_q75": 11600,
+      "unique_genres": 43,
+      "year_min": 1917,
+      "year_max": 2021,
+      "hidden_gems_count": 1317,
+      "blockbusters_count": 2697
+    },
+    "numeric_profiles": {
+      "score": {
+        "count": 15875,
+        "mean": 6.3465,
+        "std": 0.9727,
+        "min": 1.25,
+        "q25": 5.7,
+        "median": 6.37,
+        "q75": 7.04,
+        "p90": 7.57,
+        "max": 9.23,
+        "skewness": -0.2421,
+        "kurtosis": 0.0855
+      },
+      "weighted_score": {
+        "count": 15875,
+        "mean": 6.5498,
+        "std": 0.4613,
+        "min": 3.2212,
+        "q25": 6.3274,
+        "median": 6.3477,
+        "q75": 6.5917,
+        "p90": 7.217,
+        "max": 9.2093,
+        "skewness": 1.9726,
+        "kurtosis": 4.9005
+      },
+      "members": {
+        "count": 16216,
+        "mean": 27591.8953,
+        "std": 93882.5056,
+        "min": 25.0,
+        "q25": 292.0,
+        "median": 1839.5,
+        "q75": 11600.0,
+        "p90": 62353.0,
+        "max": 1871043.0,
+        "skewness": 7.6081,
+        "kurtosis": 80.501
+      },
+      "episodes": {
+        "count": 15724,
+        "mean": 11.658,
+        "std": 48.9731,
+        "min": 1.0,
+        "q25": 1.0,
+        "median": 2.0,
+        "q75": 12.0,
+        "p90": 26.0,
+        "max": 3057.0,
+        "skewness": 31.3071,
+        "kurtosis": 1423.2816
+      },
+      "popularity": {
+        "count": 16216,
+        "mean": 8161.1714,
+        "std": 4714.3177,
+        "min": 1.0,
+        "q25": 4082.0,
+        "median": 8158.5,
+        "q75": 12243.25,
+        "p90": 14696.5,
+        "max": 16338.0,
+        "skewness": 0.0008,
+        "kurtosis": -1.1988
+      },
+      "ranked": {
+        "count": 14553,
+        "mean": 7332.3766,
+        "std": 4235.7573,
+        "min": 1.0,
+        "q25": 3659.0,
+        "median": 7337.0,
+        "q75": 10993.0,
+        "p90": 13201.8,
+        "max": 14675.0,
+        "skewness": -0.0001,
+        "kurtosis": -1.1987
+      },
+      "start_year": {
+        "count": 15943,
+        "mean": 2004.3183,
+        "std": 14.8534,
+        "min": 1917.0,
+        "q25": 1998.0,
+        "median": 2009.0,
+        "q75": 2015.0,
+        "p90": 2018.0,
+        "max": 2021.0,
+        "skewness": -2.0645,
+        "kurtosis": 6.2339
+      },
+      "genre_count": {
+        "count": 16216,
+        "mean": 2.873,
+        "std": 1.6558,
+        "min": 0.0,
+        "q25": 2.0,
+        "median": 3.0,
+        "q75": 4.0,
+        "p90": 5.0,
+        "max": 13.0,
+        "skewness": 0.8201,
+        "kurtosis": 0.5018
+      },
+      "synopsis_word_count": {
+        "count": 16216,
+        "mean": 63.0081,
+        "std": 57.9781,
+        "min": 0.0,
+        "q25": 15.0,
+        "median": 47.0,
+        "q75": 96.0,
+        "p90": 151.0,
+        "max": 466.0,
+        "skewness": 1.1992,
+        "kurtosis": 1.4415
+      }
+    },
+    "genre_summary": [
+      {
+        "genre": "Comedy",
+        "anime_count": 5640,
+        "catalog_share_pct": 34.78,
+        "scored_count": 5537,
+        "mean_score": 6.54,
+        "median_score": 6.58,
+        "mean_members": 37745.5,
+        "median_members": 3824.5,
+        "total_members": 212884532,
+        "unranked_count": 168
+      },
+      {
+        "genre": "Action",
+        "anime_count": 3572,
+        "catalog_share_pct": 22.03,
+        "scored_count": 3457,
+        "mean_score": 6.719,
+        "median_score": 6.77,
+        "mean_members": 55678.1,
+        "median_members": 6783.0,
+        "total_members": 198882186,
+        "unranked_count": 159
+      },
+      {
+        "genre": "Fantasy",
+        "anime_count": 2971,
+        "catalog_share_pct": 18.32,
+        "scored_count": 2885,
+        "mean_score": 6.604,
+        "median_score": 6.59,
+        "mean_members": 40935.3,
+        "median_members": 3143.0,
+        "total_members": 121618727,
+        "unranked_count": 164
+      },
+      {
+        "genre": "Adventure",
+        "anime_count": 2753,
+        "catalog_share_pct": 16.98,
+        "scored_count": 2704,
+        "mean_score": 6.66,
+        "median_score": 6.66,
+        "mean_members": 35077.4,
+        "median_members": 2968.0,
+        "total_members": 96568106,
+        "unranked_count": 64
+      },
+      {
+        "genre": "Sci-Fi",
+        "anime_count": 2462,
+        "catalog_share_pct": 15.18,
+        "scored_count": 2396,
+        "mean_score": 6.583,
+        "median_score": 6.62,
+        "mean_members": 33637.8,
+        "median_members": 4154.0,
+        "total_members": 82816237,
+        "unranked_count": 100
+      },
+      {
+        "genre": "Kids",
+        "anime_count": 2458,
+        "catalog_share_pct": 15.16,
+        "scored_count": 2448,
+        "mean_score": 5.962,
+        "median_score": 6.03,
+        "mean_members": 2033.3,
+        "median_members": 169.0,
+        "total_members": 4997897,
+        "unranked_count": 10
+      },
+      {
+        "genre": "Drama",
+        "anime_count": 2457,
+        "catalog_share_pct": 15.15,
+        "scored_count": 2388,
+        "mean_score": 6.9,
+        "median_score": 6.91,
+        "mean_members": 50881.3,
+        "median_members": 6339.0,
+        "total_members": 125015428,
+        "unranked_count": 116
+      },
+      {
+        "genre": "Shounen",
+        "anime_count": 1915,
+        "catalog_share_pct": 11.81,
+        "scored_count": 1869,
+        "mean_score": 7.001,
+        "median_score": 7.08,
+        "mean_members": 62562.1,
+        "median_members": 10797.0,
+        "total_members": 119806443,
+        "unranked_count": 46
+      },
+      {
+        "genre": "Music",
+        "anime_count": 1863,
+        "catalog_share_pct": 11.49,
+        "scored_count": 1825,
+        "mean_score": 5.692,
+        "median_score": 5.57,
+        "mean_members": 6424.6,
+        "median_members": 251.0,
+        "total_members": 11969110,
+        "unranked_count": 44
+      },
+      {
+        "genre": "Romance",
+        "anime_count": 1762,
+        "catalog_share_pct": 10.87,
+        "scored_count": 1718,
+        "mean_score": 6.915,
+        "median_score": 6.96,
+        "mean_members": 72304.5,
+        "median_members": 17307.0,
+        "total_members": 127400463,
+        "unranked_count": 110
+      },
+      {
+        "genre": "Slice of Life",
+        "anime_count": 1744,
+        "catalog_share_pct": 10.75,
+        "scored_count": 1693,
+        "mean_score": 6.606,
+        "median_score": 6.62,
+        "mean_members": 39257.4,
+        "median_members": 3597.0,
+        "total_members": 68464914,
+        "unranked_count": 54
+      },
+      {
+        "genre": "School",
+        "anime_count": 1567,
+        "catalog_share_pct": 9.66,
+        "scored_count": 1507,
+        "mean_score": 6.881,
+        "median_score": 6.9,
+        "mean_members": 73848.3,
+        "median_members": 16332.0,
+        "total_members": 115720241,
+        "unranked_count": 126
+      },
+      {
+        "genre": "Supernatural",
+        "anime_count": 1358,
+        "catalog_share_pct": 8.37,
+        "scored_count": 1315,
+        "mean_score": 6.889,
+        "median_score": 6.96,
+        "mean_members": 87220.0,
+        "median_members": 16890.5,
+        "total_members": 118444785,
+        "unranked_count": 111
+      },
+      {
+        "genre": "Hentai",
+        "anime_count": 1295,
+        "catalog_share_pct": 7.99,
+        "scored_count": 1290,
+        "mean_score": 6.173,
+        "median_score": 6.24,
+        "mean_members": 4377.2,
+        "median_members": 3119.0,
+        "total_members": 5668504,
+        "unranked_count": 1295
+      },
+      {
+        "genre": "Mecha",
+        "anime_count": 1060,
+        "catalog_share_pct": 6.54,
+        "scored_count": 1039,
+        "mean_score": 6.574,
+        "median_score": 6.6,
+        "mean_members": 24976.5,
+        "median_members": 3444.0,
+        "total_members": 26475132,
+        "unranked_count": 27
+      },
+      {
+        "genre": "Historical",
+        "anime_count": 1051,
+        "catalog_share_pct": 6.48,
+        "scored_count": 1031,
+        "mean_score": 6.633,
+        "median_score": 6.61,
+        "mean_members": 21953.5,
+        "median_members": 1206.0,
+        "total_members": 23073111,
+        "unranked_count": 36
+      },
+      {
+        "genre": "Magic",
+        "anime_count": 1013,
+        "catalog_share_pct": 6.25,
+        "scored_count": 991,
+        "mean_score": 6.732,
+        "median_score": 6.77,
+        "mean_members": 48345.6,
+        "median_members": 6408.0,
+        "total_members": 48974116,
+        "unranked_count": 46
+      },
+      {
+        "genre": "Seinen",
+        "anime_count": 805,
+        "catalog_share_pct": 4.96,
+        "scored_count": 773,
+        "mean_score": 6.929,
+        "median_score": 7.0,
+        "mean_members": 58383.4,
+        "median_members": 10438.0,
+        "total_members": 46998630,
+        "unranked_count": 33
+      },
+      {
+        "genre": "Ecchi",
+        "anime_count": 740,
+        "catalog_share_pct": 4.56,
+        "scored_count": 722,
+        "mean_score": 6.553,
+        "median_score": 6.65,
+        "mean_members": 68182.2,
+        "median_members": 21238.0,
+        "total_members": 50454794,
+        "unranked_count": 23
+      },
+      {
+        "genre": "Sports",
+        "anime_count": 679,
+        "catalog_share_pct": 4.19,
+        "scored_count": 661,
+        "mean_score": 6.674,
+        "median_score": 6.66,
+        "mean_members": 23697.9,
+        "median_members": 2889.0,
+        "total_members": 16090892,
+        "unranked_count": 25
+      },
+      {
+        "genre": "Mystery",
+        "anime_count": 674,
+        "catalog_share_pct": 4.16,
+        "scored_count": 645,
+        "mean_score": 7.118,
+        "median_score": 7.24,
+        "mean_members": 87030.9,
+        "median_members": 15145.0,
+        "total_members": 58658815,
+        "unranked_count": 35
+      },
+      {
+        "genre": "Shoujo",
+        "anime_count": 668,
+        "catalog_share_pct": 4.12,
+        "scored_count": 659,
+        "mean_score": 6.857,
+        "median_score": 6.88,
+        "mean_members": 33125.2,
+        "median_members": 4471.5,
+        "total_members": 22127611,
+        "unranked_count": 9
+      },
+      {
+        "genre": "Parody",
+        "anime_count": 619,
+        "catalog_share_pct": 3.82,
+        "scored_count": 614,
+        "mean_score": 6.224,
+        "median_score": 6.13,
+        "mean_members": 26556.9,
+        "median_members": 1643.0,
+        "total_members": 16438731,
+        "unranked_count": 18
+      },
+      {
+        "genre": "Super Power",
+        "anime_count": 600,
+        "catalog_share_pct": 3.7,
+        "scored_count": 592,
+        "mean_score": 6.714,
+        "median_score": 6.85,
+        "mean_members": 81129.8,
+        "median_members": 12693.5,
+        "total_members": 48677884,
+        "unranked_count": 13
+      },
+      {
+        "genre": "Military",
+        "anime_count": 541,
+        "catalog_share_pct": 3.34,
+        "scored_count": 518,
+        "mean_score": 6.872,
+        "median_score": 6.99,
+        "mean_members": 50746.5,
+        "median_members": 8963.0,
+        "total_members": 27453873,
+        "unranked_count": 28
+      },
+      {
+        "genre": "Space",
+        "anime_count": 475,
+        "catalog_share_pct": 2.93,
+        "scored_count": 461,
+        "mean_score": 6.579,
+        "median_score": 6.67,
+        "mean_members": 17739.1,
+        "median_members": 3221.0,
+        "total_members": 8426086,
+        "unranked_count": 18
+      },
+      {
+        "genre": "Demons",
+        "anime_count": 453,
+        "catalog_share_pct": 2.79,
+        "scored_count": 440,
+        "mean_score": 6.675,
+        "median_score": 6.705,
+        "mean_members": 49292.7,
+        "median_members": 4739.0,
+        "total_members": 22329610,
+        "unranked_count": 77
+      },
+      {
+        "genre": "Horror",
+        "anime_count": 434,
+        "catalog_share_pct": 2.68,
+        "scored_count": 427,
+        "mean_score": 6.292,
+        "median_score": 6.31,
+        "mean_members": 56122.0,
+        "median_members": 5100.0,
+        "total_members": 24356951,
+        "unranked_count": 39
+      },
+      {
+        "genre": "Dementia",
+        "anime_count": 402,
+        "catalog_share_pct": 2.48,
+        "scored_count": 401,
+        "mean_score": 5.082,
+        "median_score": 4.99,
+        "mean_members": 13031.7,
+        "median_members": 299.0,
+        "total_members": 5238731,
+        "unranked_count": 3
+      },
+      {
+        "genre": "Harem",
+        "anime_count": 374,
+        "catalog_share_pct": 2.31,
+        "scored_count": 368,
+        "mean_score": 6.87,
+        "median_score": 6.93,
+        "mean_members": 100583.9,
+        "median_members": 41013.5,
+        "total_members": 37618373,
+        "unranked_count": 46
+      },
+      {
+        "genre": "Martial Arts",
+        "anime_count": 367,
+        "catalog_share_pct": 2.26,
+        "scored_count": 361,
+        "mean_score": 6.745,
+        "median_score": 6.8,
+        "mean_members": 36116.8,
+        "median_members": 4351.0,
+        "total_members": 13254852,
+        "unranked_count": 15
+      },
+      {
+        "genre": "Game",
+        "anime_count": 348,
+        "catalog_share_pct": 2.15,
+        "scored_count": 340,
+        "mean_score": 6.488,
+        "median_score": 6.5,
+        "mean_members": 51182.3,
+        "median_members": 3032.0,
+        "total_members": 17811454,
+        "unranked_count": 8
+      },
+      {
+        "genre": "Psychological",
+        "anime_count": 322,
+        "catalog_share_pct": 1.99,
+        "scored_count": 308,
+        "mean_score": 6.901,
+        "median_score": 7.2,
+        "mean_members": 117539.3,
+        "median_members": 30464.5,
+        "total_members": 37847657,
+        "unranked_count": 20
+      },
+      {
+        "genre": "Police",
+        "anime_count": 239,
+        "catalog_share_pct": 1.47,
+        "scored_count": 229,
+        "mean_score": 6.969,
+        "median_score": 7.1,
+        "mean_members": 37978.9,
+        "median_members": 7759.0,
+        "total_members": 9076955,
+        "unranked_count": 13
+      },
+      {
+        "genre": "Samurai",
+        "anime_count": 199,
+        "catalog_share_pct": 1.23,
+        "scored_count": 195,
+        "mean_score": 6.695,
+        "median_score": 6.65,
+        "mean_members": 35726.7,
+        "median_members": 4440.0,
+        "total_members": 7109611,
+        "unranked_count": 6
+      },
+      {
+        "genre": "Vampire",
+        "anime_count": 135,
+        "catalog_share_pct": 0.83,
+        "scored_count": 130,
+        "mean_score": 6.876,
+        "median_score": 7.01,
+        "mean_members": 97106.5,
+        "median_members": 27712.0,
+        "total_members": 13109381,
+        "unranked_count": 8
+      },
+      {
+        "genre": "Thriller",
+        "anime_count": 120,
+        "catalog_share_pct": 0.74,
+        "scored_count": 112,
+        "mean_score": 7.094,
+        "median_score": 7.505,
+        "mean_members": 155606.4,
+        "median_members": 42233.5,
+        "total_members": 18672767,
+        "unranked_count": 9
+      },
+      {
+        "genre": "Cars",
+        "anime_count": 117,
+        "catalog_share_pct": 0.72,
+        "scored_count": 117,
+        "mean_score": 6.011,
+        "median_score": 5.83,
+        "mean_members": 9186.6,
+        "median_members": 382.0,
+        "total_members": 1074829,
+        "unranked_count": 0
+      },
+      {
+        "genre": "Josei",
+        "anime_count": 93,
+        "catalog_share_pct": 0.57,
+        "scored_count": 90,
+        "mean_score": 6.98,
+        "median_score": 7.115,
+        "mean_members": 49794.0,
+        "median_members": 21508.0,
+        "total_members": 4630841,
+        "unranked_count": 4
+      },
+      {
+        "genre": "Shounen Ai",
+        "anime_count": 91,
+        "catalog_share_pct": 0.56,
+        "scored_count": 83,
+        "mean_score": 6.834,
+        "median_score": 6.95,
+        "mean_members": 28280.5,
+        "median_members": 11022.0,
+        "total_members": 2573521,
+        "unranked_count": 9
+      },
+      {
+        "genre": "Shoujo Ai",
+        "anime_count": 73,
+        "catalog_share_pct": 0.45,
+        "scored_count": 72,
+        "mean_score": 6.924,
+        "median_score": 6.96,
+        "mean_members": 51919.3,
+        "median_members": 31973.0,
+        "total_members": 3790111,
+        "unranked_count": 2
+      },
+      {
+        "genre": "Yaoi",
+        "anime_count": 40,
+        "catalog_share_pct": 0.25,
+        "scored_count": 38,
+        "mean_score": 6.36,
+        "median_score": 6.48,
+        "mean_members": 20169.5,
+        "median_members": 13753.5,
+        "total_members": 806782,
+        "unranked_count": 40
+      },
+      {
+        "genre": "Yuri",
+        "anime_count": 40,
+        "catalog_share_pct": 0.25,
+        "scored_count": 39,
+        "mean_score": 6.006,
+        "median_score": 5.99,
+        "mean_members": 7469.5,
+        "median_members": 3722.0,
+        "total_members": 298780,
+        "unranked_count": 40
+      }
+    ],
+    "top_genre_pairs_by_score": [
+      {
+        "pair": "Psychological + Thriller",
+        "count": 42,
+        "mean_score": 7.6,
+        "median_score": 7.755
+      },
+      {
+        "pair": "Mystery + Thriller",
+        "count": 53,
+        "mean_score": 7.572,
+        "median_score": 7.67
+      },
+      {
+        "pair": "Mystery + Shounen",
+        "count": 124,
+        "mean_score": 7.559,
+        "median_score": 7.575
+      },
+      {
+        "pair": "Drama + Josei",
+        "count": 33,
+        "mean_score": 7.515,
+        "median_score": 7.5
+      },
+      {
+        "pair": "Samurai + Shounen",
+        "count": 49,
+        "mean_score": 7.511,
+        "median_score": 7.41
+      },
+      {
+        "pair": "Police + Shounen",
+        "count": 69,
+        "mean_score": 7.502,
+        "median_score": 7.58
+      },
+      {
+        "pair": "Historical + Mystery",
+        "count": 49,
+        "mean_score": 7.47,
+        "median_score": 7.4
+      },
+      {
+        "pair": "Drama + Super Power",
+        "count": 60,
+        "mean_score": 7.469,
+        "median_score": 7.575
+      },
+      {
+        "pair": "Demons + Shoujo",
+        "count": 46,
+        "mean_score": 7.462,
+        "median_score": 7.59
+      },
+      {
+        "pair": "Psychological + Seinen",
+        "count": 45,
+        "mean_score": 7.451,
+        "median_score": 7.51
+      },
+      {
+        "pair": "Mystery + Police",
+        "count": 86,
+        "mean_score": 7.449,
+        "median_score": 7.605
+      },
+      {
+        "pair": "Drama + Thriller",
+        "count": 39,
+        "mean_score": 7.417,
+        "median_score": 7.66
+      },
+      {
+        "pair": "Mystery + Seinen",
+        "count": 89,
+        "mean_score": 7.412,
+        "median_score": 7.32
+      },
+      {
+        "pair": "Historical + Shounen",
+        "count": 91,
+        "mean_score": 7.359,
+        "median_score": 7.41
+      },
+      {
+        "pair": "Shounen + Slice of Life",
+        "count": 100,
+        "mean_score": 7.349,
+        "median_score": 7.48
+      }
+    ],
+    "top_genre_pairs_by_volume": [
+      {
+        "pair": "Action + Sci-Fi",
+        "count": 1195,
+        "mean_score": 6.674,
+        "median_score": 6.69
+      },
+      {
+        "pair": "Adventure + Fantasy",
+        "count": 1134,
+        "mean_score": 6.788,
+        "median_score": 6.77
+      },
+      {
+        "pair": "Action + Adventure",
+        "count": 1099,
+        "mean_score": 6.797,
+        "median_score": 6.84
+      },
+      {
+        "pair": "Action + Comedy",
+        "count": 1030,
+        "mean_score": 6.915,
+        "median_score": 6.985
+      },
+      {
+        "pair": "Comedy + Shounen",
+        "count": 1025,
+        "mean_score": 7.145,
+        "median_score": 7.23
+      },
+      {
+        "pair": "Adventure + Comedy",
+        "count": 1023,
+        "mean_score": 6.828,
+        "median_score": 6.85
+      },
+      {
+        "pair": "Comedy + Fantasy",
+        "count": 988,
+        "mean_score": 6.76,
+        "median_score": 6.77
+      },
+      {
+        "pair": "Action + Fantasy",
+        "count": 952,
+        "mean_score": 6.88,
+        "median_score": 6.93
+      },
+      {
+        "pair": "Comedy + Slice of Life",
+        "count": 918,
+        "mean_score": 6.722,
+        "median_score": 6.75
+      },
+      {
+        "pair": "Comedy + School",
+        "count": 883,
+        "mean_score": 6.967,
+        "median_score": 7.02
+      },
+      {
+        "pair": "Comedy + Romance",
+        "count": 859,
+        "mean_score": 7.048,
+        "median_score": 7.1
+      },
+      {
+        "pair": "Action + Shounen",
+        "count": 852,
+        "mean_score": 6.969,
+        "median_score": 7.045
+      },
+      {
+        "pair": "Mecha + Sci-Fi",
+        "count": 793,
+        "mean_score": 6.663,
+        "median_score": 6.68
+      },
+      {
+        "pair": "Adventure + Sci-Fi",
+        "count": 705,
+        "mean_score": 6.65,
+        "median_score": 6.7
+      },
+      {
+        "pair": "Comedy + Sci-Fi",
+        "count": 693,
+        "mean_score": 6.682,
+        "median_score": 6.73
+      }
+    ],
+    "decade_summary": [
+      {
+        "decade": "1910s",
+        "anime_count": 23,
+        "mean_score": 5.898,
+        "median_score": 5.96,
+        "mean_members": 535.5,
+        "median_members": 256.0,
+        "median_episodes": 1.0
+      },
+      {
+        "decade": "1920s",
+        "anime_count": 34,
+        "mean_score": 5.411,
+        "median_score": 5.35,
+        "mean_members": 475.5,
+        "median_members": 289.5,
+        "median_episodes": 1.0
+      },
+      {
+        "decade": "1930s",
+        "anime_count": 104,
+        "mean_score": 5.076,
+        "median_score": 5.07,
+        "mean_members": 561.3,
+        "median_members": 528.0,
+        "median_episodes": 1.0
+      },
+      {
+        "decade": "1940s",
+        "anime_count": 35,
+        "mean_score": 5.468,
+        "median_score": 5.36,
+        "mean_members": 482.6,
+        "median_members": 287.0,
+        "median_episodes": 1.0
+      },
+      {
+        "decade": "1950s",
+        "anime_count": 45,
+        "mean_score": 5.594,
+        "median_score": 5.49,
+        "mean_members": 417.0,
+        "median_members": 235.0,
+        "median_episodes": 1.0
+      },
+      {
+        "decade": "1960s",
+        "anime_count": 232,
+        "mean_score": 5.576,
+        "median_score": 5.63,
+        "mean_members": 893.6,
+        "median_members": 295.0,
+        "median_episodes": 1.0
+      },
+      {
+        "decade": "1970s",
+        "anime_count": 484,
+        "mean_score": 5.916,
+        "median_score": 6.12,
+        "mean_members": 2016.7,
+        "median_members": 403.5,
+        "median_episodes": 1.0
+      },
+      {
+        "decade": "1980s",
+        "anime_count": 1254,
+        "mean_score": 6.204,
+        "median_score": 6.24,
+        "mean_members": 5586.0,
+        "median_members": 599.0,
+        "median_episodes": 1.0
+      },
+      {
+        "decade": "1990s",
+        "anime_count": 2057,
+        "mean_score": 6.349,
+        "median_score": 6.32,
+        "mean_members": 10197.5,
+        "median_members": 1001.0,
+        "median_episodes": 1.0
+      },
+      {
+        "decade": "2000s",
+        "anime_count": 4049,
+        "mean_score": 6.435,
+        "median_score": 6.49,
+        "mean_members": 28972.4,
+        "median_members": 3182.0,
+        "median_episodes": 2.0
+      },
+      {
+        "decade": "2010s",
+        "anime_count": 7433,
+        "mean_score": 6.413,
+        "median_score": 6.46,
+        "mean_members": 40002.6,
+        "median_members": 3527.0,
+        "median_episodes": 2.0
+      },
+      {
+        "decade": "2020s",
+        "anime_count": 193,
+        "mean_score": 7.89,
+        "median_score": 7.89,
+        "mean_members": 13594.6,
+        "median_members": 3693.0,
+        "median_episodes": 1.0
+      }
+    ],
+    "yearly_trends": [
+      {
+        "year": 1960,
+        "anime_count": 9,
+        "mean_score": 5.174,
+        "median_members": 252.0,
+        "total_members": 4181
+      },
+      {
+        "year": 1961,
+        "anime_count": 14,
+        "mean_score": 5.456,
+        "median_members": 200.5,
+        "total_members": 5543
+      },
+      {
+        "year": 1962,
+        "anime_count": 13,
+        "mean_score": 5.455,
+        "median_members": 201.0,
+        "total_members": 17088
+      },
+      {
+        "year": 1963,
+        "anime_count": 18,
+        "mean_score": 5.678,
+        "median_members": 340.0,
+        "total_members": 19445
+      },
+      {
+        "year": 1964,
+        "anime_count": 22,
+        "mean_score": 5.313,
+        "median_members": 366.0,
+        "total_members": 15115
+      },
+      {
+        "year": 1965,
+        "anime_count": 26,
+        "mean_score": 5.498,
+        "median_members": 324.0,
+        "total_members": 15765
+      },
+      {
+        "year": 1966,
+        "anime_count": 29,
+        "mean_score": 5.54,
+        "median_members": 292.0,
+        "total_members": 17361
+      },
+      {
+        "year": 1967,
+        "anime_count": 32,
+        "mean_score": 5.492,
+        "median_members": 247.5,
+        "total_members": 24847
+      },
+      {
+        "year": 1968,
+        "anime_count": 34,
+        "mean_score": 5.74,
+        "median_members": 382.5,
+        "total_members": 30818
+      },
+      {
+        "year": 1969,
+        "anime_count": 35,
+        "mean_score": 5.889,
+        "median_members": 424.0,
+        "total_members": 57162
+      },
+      {
+        "year": 1970,
+        "anime_count": 44,
+        "mean_score": 5.721,
+        "median_members": 272.5,
+        "total_members": 64166
+      },
+      {
+        "year": 1971,
+        "anime_count": 45,
+        "mean_score": 5.746,
+        "median_members": 276.0,
+        "total_members": 78658
+      },
+      {
+        "year": 1972,
+        "anime_count": 37,
+        "mean_score": 5.684,
+        "median_members": 413.0,
+        "total_members": 58257
+      },
+      {
+        "year": 1973,
+        "anime_count": 32,
+        "mean_score": 5.949,
+        "median_members": 482.5,
+        "total_members": 69146
+      },
+      {
+        "year": 1974,
+        "anime_count": 44,
+        "mean_score": 5.85,
+        "median_members": 286.0,
+        "total_members": 69850
+      },
+      {
+        "year": 1975,
+        "anime_count": 46,
+        "mean_score": 5.795,
+        "median_members": 554.0,
+        "total_members": 54326
+      },
+      {
+        "year": 1976,
+        "anime_count": 49,
+        "mean_score": 5.966,
+        "median_members": 378.0,
+        "total_members": 49588
+      },
+      {
+        "year": 1977,
+        "anime_count": 50,
+        "mean_score": 6.062,
+        "median_members": 521.0,
+        "total_members": 67426
+      },
+      {
+        "year": 1978,
+        "anime_count": 58,
+        "mean_score": 6.155,
+        "median_members": 491.5,
+        "total_members": 153825
+      },
+      {
+        "year": 1979,
+        "anime_count": 79,
+        "mean_score": 6.026,
+        "median_members": 448.0,
+        "total_members": 310861
+      },
+      {
+        "year": 1980,
+        "anime_count": 80,
+        "mean_score": 6.105,
+        "median_members": 533.0,
+        "total_members": 112021
+      },
+      {
+        "year": 1981,
+        "anime_count": 91,
+        "mean_score": 6.436,
+        "median_members": 680.0,
+        "total_members": 218152
+      },
+      {
+        "year": 1982,
+        "anime_count": 98,
+        "mean_score": 6.189,
+        "median_members": 342.0,
+        "total_members": 211871
+      },
+      {
+        "year": 1983,
+        "anime_count": 99,
+        "mean_score": 6.139,
+        "median_members": 482.0,
+        "total_members": 250431
+      },
+      {
+        "year": 1984,
+        "anime_count": 107,
+        "mean_score": 6.086,
+        "median_members": 486.0,
+        "total_members": 468859
+      },
+      {
+        "year": 1985,
+        "anime_count": 127,
+        "mean_score": 6.077,
+        "median_members": 660.0,
+        "total_members": 406378
+      },
+      {
+        "year": 1986,
+        "anime_count": 139,
+        "mean_score": 6.235,
+        "median_members": 725.0,
+        "total_members": 1290717
+      },
+      {
+        "year": 1987,
+        "anime_count": 162,
+        "mean_score": 6.168,
+        "median_members": 771.5,
+        "total_members": 469180
+      },
+      {
+        "year": 1988,
+        "anime_count": 161,
+        "mean_score": 6.385,
+        "median_members": 722.0,
+        "total_members": 1945288
+      },
+      {
+        "year": 1989,
+        "anime_count": 190,
+        "mean_score": 6.181,
+        "median_members": 625.5,
+        "total_members": 1631995
+      },
+      {
+        "year": 1990,
+        "anime_count": 202,
+        "mean_score": 6.198,
+        "median_members": 448.0,
+        "total_members": 606073
+      },
+      {
+        "year": 1991,
+        "anime_count": 193,
+        "mean_score": 6.228,
+        "median_members": 698.0,
+        "total_members": 663701
+      },
+      {
+        "year": 1992,
+        "anime_count": 210,
+        "mean_score": 6.349,
+        "median_members": 535.5,
+        "total_members": 1375598
+      },
+      {
+        "year": 1993,
+        "anime_count": 197,
+        "mean_score": 6.402,
+        "median_members": 534.0,
+        "total_members": 1252712
+      },
+      {
+        "year": 1994,
+        "anime_count": 195,
+        "mean_score": 6.348,
+        "median_members": 1307.0,
+        "total_members": 1163485
+      },
+      {
+        "year": 1995,
+        "anime_count": 187,
+        "mean_score": 6.454,
+        "median_members": 1434.0,
+        "total_members": 2923986
+      },
+      {
+        "year": 1996,
+        "anime_count": 200,
+        "mean_score": 6.327,
+        "median_members": 1603.5,
+        "total_members": 2010118
+      },
+      {
+        "year": 1997,
+        "anime_count": 200,
+        "mean_score": 6.37,
+        "median_members": 1205.0,
+        "total_members": 2898313
+      },
+      {
+        "year": 1998,
+        "anime_count": 226,
+        "mean_score": 6.394,
+        "median_members": 1482.0,
+        "total_members": 4027092
+      },
+      {
+        "year": 1999,
+        "anime_count": 247,
+        "mean_score": 6.404,
+        "median_members": 1393.0,
+        "total_members": 4055159
+      },
+      {
+        "year": 2000,
+        "anime_count": 242,
+        "mean_score": 6.329,
+        "median_members": 1634.0,
+        "total_members": 4099993
+      },
+      {
+        "year": 2001,
+        "anime_count": 355,
+        "mean_score": 6.252,
+        "median_members": 1698.0,
+        "total_members": 5256994
+      },
+      {
+        "year": 2002,
+        "anime_count": 344,
+        "mean_score": 6.28,
+        "median_members": 2289.0,
+        "total_members": 6769339
+      },
+      {
+        "year": 2003,
+        "anime_count": 368,
+        "mean_score": 6.322,
+        "median_members": 2676.0,
+        "total_members": 6604557
+      },
+      {
+        "year": 2004,
+        "anime_count": 380,
+        "mean_score": 6.374,
+        "median_members": 3210.0,
+        "total_members": 10465586
+      },
+      {
+        "year": 2005,
+        "anime_count": 427,
+        "mean_score": 6.429,
+        "median_members": 3231.0,
+        "total_members": 8857508
+      },
+      {
+        "year": 2006,
+        "anime_count": 464,
+        "mean_score": 6.53,
+        "median_members": 4077.0,
+        "total_members": 18437506
+      },
+      {
+        "year": 2007,
+        "anime_count": 457,
+        "mean_score": 6.617,
+        "median_members": 4544.0,
+        "total_members": 17350150
+      },
+      {
+        "year": 2008,
+        "anime_count": 475,
+        "mean_score": 6.552,
+        "median_members": 4736.0,
+        "total_members": 19809524
+      },
+      {
+        "year": 2009,
+        "anime_count": 537,
+        "mean_score": 6.489,
+        "median_members": 4399.0,
+        "total_members": 19658231
+      },
+      {
+        "year": 2010,
+        "anime_count": 549,
+        "mean_score": 6.459,
+        "median_members": 4175.0,
+        "total_members": 22107727
+      },
+      {
+        "year": 2011,
+        "anime_count": 655,
+        "mean_score": 6.397,
+        "median_members": 4209.0,
+        "total_members": 28560667
+      },
+      {
+        "year": 2012,
+        "anime_count": 706,
+        "mean_score": 6.424,
+        "median_members": 4154.5,
+        "total_members": 32780629
+      },
+      {
+        "year": 2013,
+        "anime_count": 717,
+        "mean_score": 6.393,
+        "median_members": 4212.0,
+        "total_members": 32040104
+      },
+      {
+        "year": 2014,
+        "anime_count": 830,
+        "mean_score": 6.385,
+        "median_members": 3848.0,
+        "total_members": 39355084
+      },
+      {
+        "year": 2015,
+        "anime_count": 766,
+        "mean_score": 6.394,
+        "median_members": 3550.5,
+        "total_members": 37115605
+      },
+      {
+        "year": 2016,
+        "anime_count": 870,
+        "mean_score": 6.39,
+        "median_members": 3679.5,
+        "total_members": 34923885
+      },
+      {
+        "year": 2017,
+        "anime_count": 892,
+        "mean_score": 6.37,
+        "median_members": 2529.0,
+        "total_members": 28305358
+      },
+      {
+        "year": 2018,
+        "anime_count": 838,
+        "mean_score": 6.458,
+        "median_members": 2462.5,
+        "total_members": 24966638
+      },
+      {
+        "year": 2019,
+        "anime_count": 610,
+        "mean_score": 6.495,
+        "median_members": 2675.0,
+        "total_members": 17183378
+      },
+      {
+        "year": 2020,
+        "anime_count": 187,
+        "mean_score": 7.89,
+        "median_members": 3977.0,
+        "total_members": 2610274
+      },
+      {
+        "year": 2021,
+        "anime_count": 6,
+        "mean_score": null,
+        "median_members": 1633.5,
+        "total_members": 13481
+      }
+    ],
+    "episode_tier_summary": [
+      {
+        "episode_tier": "1 (Movie/Special)",
+        "anime_count": 7773,
+        "mean_score": 6.115,
+        "median_score": 6.13,
+        "mean_members": 10029.0,
+        "median_members": 705.0
+      },
+      {
+        "episode_tier": "2-6 (OVA/Short)",
+        "anime_count": 2788,
+        "mean_score": 6.314,
+        "median_score": 6.32,
+        "mean_members": 10168.2,
+        "median_members": 3042.0
+      },
+      {
+        "episode_tier": "7-13 (1-Cour)",
+        "anime_count": 2464,
+        "mean_score": 6.731,
+        "median_score": 6.75,
+        "mean_members": 81357.8,
+        "median_members": 24427.5
+      },
+      {
+        "episode_tier": "14-26 (2-Cour)",
+        "anime_count": 1333,
+        "mean_score": 6.807,
+        "median_score": 6.79,
+        "mean_members": 74269.8,
+        "median_members": 5695.0
+      },
+      {
+        "episode_tier": "27-52 (Long)",
+        "anime_count": 966,
+        "mean_score": 6.643,
+        "median_score": 6.65,
+        "mean_members": 17447.1,
+        "median_members": 1436.0
+      },
+      {
+        "episode_tier": "53+ (Mega-Series)",
+        "anime_count": 400,
+        "mean_score": 6.632,
+        "median_score": 6.57,
+        "mean_members": 49902.2,
+        "median_members": 910.0
+      },
+      {
+        "episode_tier": "Unknown",
+        "anime_count": 492,
+        "mean_score": 6.024,
+        "median_score": 6.175,
+        "mean_members": 9844.6,
+        "median_members": 1091.5
+      }
+    ],
+    "season_summary": [
+      {
+        "season": "Winter",
+        "anime_count": 3319,
+        "mean_score": 6.403,
+        "median_score": 6.42,
+        "mean_members": 26703.1,
+        "median_members": 2655.0
+      },
+      {
+        "season": "Spring",
+        "anime_count": 3598,
+        "mean_score": 6.421,
+        "median_score": 6.45,
+        "mean_members": 34132.6,
+        "median_members": 2502.5
+      },
+      {
+        "season": "Summer",
+        "anime_count": 3473,
+        "mean_score": 6.407,
+        "median_score": 6.41,
+        "mean_members": 30226.5,
+        "median_members": 2370.0
+      },
+      {
+        "season": "Fall",
+        "anime_count": 3880,
+        "mean_score": 6.444,
+        "median_score": 6.46,
+        "mean_members": 32899.5,
+        "median_members": 2864.5
+      },
+      {
+        "season": "Unknown",
+        "anime_count": 1946,
+        "mean_score": 5.73,
+        "median_score": 5.68,
+        "mean_members": 1730.1,
+        "median_members": 228.0
+      }
+    ],
+    "score_tier_summary": [
+      {
+        "score_tier": "Masterpiece (8.5+)",
+        "count": 104,
+        "share_pct": 0.64
+      },
+      {
+        "score_tier": "Great (7.5-8.49)",
+        "count": 1748,
+        "share_pct": 10.78
+      },
+      {
+        "score_tier": "Good (6.5-7.49)",
+        "count": 5293,
+        "share_pct": 32.64
+      },
+      {
+        "score_tier": "Average (5.5-6.49)",
+        "count": 5715,
+        "share_pct": 35.24
+      },
+      {
+        "score_tier": "Below Avg (<5.5)",
+        "count": 3015,
+        "share_pct": 18.59
+      },
+      {
+        "score_tier": "Unscored",
+        "count": 341,
+        "share_pct": 2.1
+      }
+    ],
+    "leaderboards": {
+      "top_by_score": [
+        {
+          "uid": 5114,
+          "title": "Fullmetal Alchemist: Brotherhood",
+          "score": 9.23,
+          "weighted_score": 9.209,
+          "members": 1615084,
+          "popularity": 4,
+          "ranked": 1,
+          "episodes": 64,
+          "start_year": 2009,
+          "genres": [
+            "Action",
+            "Military",
+            "Adventure",
+            "Comedy",
+            "Drama",
+            "Magic",
+            "Fantasy",
+            "Shounen"
+          ],
+          "episode_tier": "53+ (Mega-Series)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/1223/96541.jpg",
+          "link": "https://myanimelist.net/anime/5114/Fullmetal_Alchemist__Brotherhood"
+        },
+        {
+          "uid": 9253,
+          "title": "Steins;Gate",
+          "score": 9.11,
+          "weighted_score": 9.086,
+          "members": 1331710,
+          "popularity": 7,
+          "ranked": 2,
+          "episodes": 24,
+          "start_year": 2011,
+          "genres": [
+            "Thriller",
+            "Sci-Fi"
+          ],
+          "episode_tier": "14-26 (2-Cour)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/5/73199.jpg",
+          "link": "https://myanimelist.net/anime/9253/Steins_Gate"
+        },
+        {
+          "uid": 11061,
+          "title": "Hunter x Hunter (2011)",
+          "score": 9.11,
+          "weighted_score": 9.08,
+          "members": 1052761,
+          "popularity": 20,
+          "ranked": 3,
+          "episodes": 148,
+          "start_year": 2011,
+          "genres": [
+            "Action",
+            "Adventure",
+            "Fantasy",
+            "Shounen",
+            "Super Power"
+          ],
+          "episode_tier": "53+ (Mega-Series)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/11/33657.jpg",
+          "link": "https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011"
+        },
+        {
+          "uid": 32281,
+          "title": "Kimi no Na wa.",
+          "score": 9.09,
+          "weighted_score": 9.062,
+          "members": 1139878,
+          "popularity": 15,
+          "ranked": 4,
+          "episodes": 1,
+          "start_year": 2016,
+          "genres": [
+            "Romance",
+            "Supernatural",
+            "School",
+            "Drama"
+          ],
+          "episode_tier": "1 (Movie/Special)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/5/87048.jpg",
+          "link": "https://myanimelist.net/anime/32281/Kimi_no_Na_wa"
+        },
+        {
+          "uid": 35151,
+          "title": "Quiz de Manabu Pinocchio no Koutsuu Ansen",
+          "score": 9.08,
+          "weighted_score": 6.367,
+          "members": 90,
+          "popularity": 15542,
+          "ranked": 13630,
+          "episodes": 1,
+          "start_year": null,
+          "genres": [
+            "Kids"
+          ],
+          "episode_tier": "1 (Movie/Special)",
+          "quadrant": "Hidden Gem",
+          "img_url": "https://cdn.myanimelist.net/images/anime/13/84760.jpg",
+          "link": "https://myanimelist.net/anime/35151/Quiz_de_Manabu_Pinocchio_no_Koutsuu_Ansen"
+        },
+        {
+          "uid": 38524,
+          "title": "Shingeki no Kyojin Season 3 Part 2",
+          "score": 9.07,
+          "weighted_score": 9.001,
+          "members": 446370,
+          "popularity": 175,
+          "ranked": 5,
+          "episodes": 10,
+          "start_year": 2019,
+          "genres": [
+            "Action",
+            "Drama",
+            "Fantasy",
+            "Military",
+            "Mystery",
+            "Shounen",
+            "Super Power"
+          ],
+          "episode_tier": "7-13 (1-Cour)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/1517/100633.jpg",
+          "link": "https://myanimelist.net/anime/38524/Shingeki_no_Kyojin_Season_3_Part_2"
+        },
+        {
+          "uid": 28977,
+          "title": "Gintama\u00b0",
+          "score": 9.05,
+          "weighted_score": 8.942,
+          "members": 281594,
+          "popularity": 351,
+          "ranked": 6,
+          "episodes": 51,
+          "start_year": 2015,
+          "genres": [
+            "Action",
+            "Comedy",
+            "Historical",
+            "Parody",
+            "Samurai",
+            "Sci-Fi",
+            "Shounen"
+          ],
+          "episode_tier": "27-52 (Long)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/3/72078.jpg",
+          "link": "https://myanimelist.net/anime/28977/Gintama%C2%B0"
+        },
+        {
+          "uid": 9969,
+          "title": "Gintama'",
+          "score": 9.04,
+          "weighted_score": 8.931,
+          "members": 278110,
+          "popularity": 353,
+          "ranked": 7,
+          "episodes": 51,
+          "start_year": 2011,
+          "genres": [
+            "Action",
+            "Sci-Fi",
+            "Comedy",
+            "Historical",
+            "Parody",
+            "Samurai",
+            "Shounen"
+          ],
+          "episode_tier": "27-52 (Long)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/4/50361.jpg",
+          "link": "https://myanimelist.net/anime/9969/Gintama"
+        },
+        {
+          "uid": 820,
+          "title": "Ginga Eiyuu Densetsu",
+          "score": 9.03,
+          "weighted_score": 8.863,
+          "members": 175423,
+          "popularity": 620,
+          "ranked": 8,
+          "episodes": 110,
+          "start_year": 1988,
+          "genres": [
+            "Military",
+            "Sci-Fi",
+            "Space",
+            "Drama"
+          ],
+          "episode_tier": "53+ (Mega-Series)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/13/13225.jpg",
+          "link": "https://myanimelist.net/anime/820/Ginga_Eiyuu_Densetsu"
+        },
+        {
+          "uid": 35180,
+          "title": "3-gatsu no Lion 2nd Season",
+          "score": 9.02,
+          "weighted_score": 8.848,
+          "members": 169544,
+          "popularity": 657,
+          "ranked": 9,
+          "episodes": 22,
+          "start_year": 2017,
+          "genres": [
+            "Drama",
+            "Game",
+            "Seinen",
+            "Slice of Life"
+          ],
+          "episode_tier": "14-26 (2-Cour)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/3/88469.jpg",
+          "link": "https://myanimelist.net/anime/35180/3-gatsu_no_Lion_2nd_Season"
+        },
+        {
+          "uid": 28851,
+          "title": "Koe no Katachi",
+          "score": 9.01,
+          "weighted_score": 8.974,
+          "members": 842277,
+          "popularity": 53,
+          "ranked": 10,
+          "episodes": 1,
+          "start_year": 2016,
+          "genres": [
+            "Drama",
+            "School",
+            "Shounen"
+          ],
+          "episode_tier": "1 (Movie/Special)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/1122/96435.jpg",
+          "link": "https://myanimelist.net/anime/28851/Koe_no_Katachi"
+        },
+        {
+          "uid": 15417,
+          "title": "Gintama': Enchousen",
+          "score": 8.98,
+          "weighted_score": 8.807,
+          "members": 166446,
+          "popularity": 667,
+          "ranked": 11,
+          "episodes": 13,
+          "start_year": 2012,
+          "genres": [
+            "Action",
+            "Comedy",
+            "Historical",
+            "Parody",
+            "Samurai",
+            "Sci-Fi",
+            "Shounen"
+          ],
+          "episode_tier": "7-13 (1-Cour)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/6/75172.jpg",
+          "link": "https://myanimelist.net/anime/15417/Gintama__Enchousen"
+        },
+        {
+          "uid": 4181,
+          "title": "Clannad: After Story",
+          "score": 8.97,
+          "weighted_score": 8.929,
+          "members": 740101,
+          "popularity": 64,
+          "ranked": 12,
+          "episodes": 24,
+          "start_year": 2008,
+          "genres": [
+            "Slice of Life",
+            "Comedy",
+            "Supernatural",
+            "Drama",
+            "Romance"
+          ],
+          "episode_tier": "14-26 (2-Cour)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/13/24647.jpg",
+          "link": "https://myanimelist.net/anime/4181/Clannad__After_Story"
+        },
+        {
+          "uid": 918,
+          "title": "Gintama",
+          "score": 8.97,
+          "weighted_score": 8.918,
+          "members": 579150,
+          "popularity": 97,
+          "ranked": 13,
+          "episodes": 201,
+          "start_year": 2006,
+          "genres": [
+            "Action",
+            "Comedy",
+            "Historical",
+            "Parody",
+            "Samurai",
+            "Sci-Fi",
+            "Shounen"
+          ],
+          "episode_tier": "53+ (Mega-Series)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/10/73274.jpg",
+          "link": "https://myanimelist.net/anime/918/Gintama"
+        },
+        {
+          "uid": 15335,
+          "title": "Gintama Movie 2: Kanketsu-hen - Yorozuya yo Eien Nare",
+          "score": 8.95,
+          "weighted_score": 8.743,
+          "members": 135232,
+          "popularity": 833,
+          "ranked": 14,
+          "episodes": 1,
+          "start_year": 2013,
+          "genres": [
+            "Action",
+            "Sci-Fi",
+            "Comedy",
+            "Historical",
+            "Parody",
+            "Samurai",
+            "Shounen"
+          ],
+          "episode_tier": "1 (Movie/Special)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/10/51723.jpg",
+          "link": "https://myanimelist.net/anime/15335/Gintama_Movie_2__Kanketsu-hen_-_Yorozuya_yo_Eien_Nare"
+        },
+        {
+          "uid": 32935,
+          "title": "Haikyuu!!: Karasuno Koukou vs. Shiratorizawa Gakuen Koukou",
+          "score": 8.94,
+          "weighted_score": 8.866,
+          "members": 395375,
+          "popularity": 223,
+          "ranked": 16,
+          "episodes": 10,
+          "start_year": 2016,
+          "genres": [
+            "Comedy",
+            "Sports",
+            "Drama",
+            "School",
+            "Shounen"
+          ],
+          "episode_tier": "7-13 (1-Cour)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/7/81992.jpg",
+          "link": "https://myanimelist.net/anime/32935/Haikyuu__Karasuno_Koukou_vs_Shiratorizawa_Gakuen_Koukou"
+        },
+        {
+          "uid": 34096,
+          "title": "Gintama.",
+          "score": 8.94,
+          "weighted_score": 8.739,
+          "members": 139309,
+          "popularity": 800,
+          "ranked": 15,
+          "episodes": 12,
+          "start_year": 2017,
+          "genres": [
+            "Action",
+            "Comedy",
+            "Historical",
+            "Parody",
+            "Samurai",
+            "Sci-Fi",
+            "Shounen"
+          ],
+          "episode_tier": "7-13 (1-Cour)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/3/83528.jpg",
+          "link": "https://myanimelist.net/anime/34096/Gintama"
+        },
+        {
+          "uid": 2904,
+          "title": "Code Geass: Hangyaku no Lelouch R2",
+          "score": 8.93,
+          "weighted_score": 8.9,
+          "members": 992196,
+          "popularity": 27,
+          "ranked": 17,
+          "episodes": 25,
+          "start_year": 2008,
+          "genres": [
+            "Action",
+            "Military",
+            "Sci-Fi",
+            "Super Power",
+            "Drama",
+            "Mecha"
+          ],
+          "episode_tier": "14-26 (2-Cour)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/4/9391.jpg",
+          "link": "https://myanimelist.net/anime/2904/Code_Geass__Hangyaku_no_Lelouch_R2"
+        },
+        {
+          "uid": 35247,
+          "title": "Owarimonogatari 2nd Season",
+          "score": 8.93,
+          "weighted_score": 8.78,
+          "members": 189944,
+          "popularity": 573,
+          "ranked": 18,
+          "episodes": 7,
+          "start_year": 2017,
+          "genres": [
+            "Mystery",
+            "Comedy",
+            "Supernatural",
+            "Vampire"
+          ],
+          "episode_tier": "7-13 (1-Cour)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/6/87322.jpg",
+          "link": "https://myanimelist.net/anime/35247/Owarimonogatari_2nd_Season"
+        },
+        {
+          "uid": 38000,
+          "title": "Kimetsu no Yaiba",
+          "score": 8.92,
+          "weighted_score": 8.869,
+          "members": 575037,
+          "popularity": 106,
+          "ranked": 19,
+          "episodes": 26,
+          "start_year": 2019,
+          "genres": [
+            "Action",
+            "Demons",
+            "Historical",
+            "Shounen",
+            "Supernatural"
+          ],
+          "episode_tier": "14-26 (2-Cour)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/1286/99889.jpg",
+          "link": "https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba"
+        }
+      ],
+      "top_by_weighted_score": [
+        {
+          "uid": 5114,
+          "title": "Fullmetal Alchemist: Brotherhood",
+          "score": 9.23,
+          "weighted_score": 9.209,
+          "members": 1615084,
+          "popularity": 4,
+          "ranked": 1,
+          "episodes": 64,
+          "start_year": 2009,
+          "genres": [
+            "Action",
+            "Military",
+            "Adventure",
+            "Comedy",
+            "Drama",
+            "Magic",
+            "Fantasy",
+            "Shounen"
+          ],
+          "episode_tier": "53+ (Mega-Series)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/1223/96541.jpg",
+          "link": "https://myanimelist.net/anime/5114/Fullmetal_Alchemist__Brotherhood"
+        },
+        {
+          "uid": 9253,
+          "title": "Steins;Gate",
+          "score": 9.11,
+          "weighted_score": 9.086,
+          "members": 1331710,
+          "popularity": 7,
+          "ranked": 2,
+          "episodes": 24,
+          "start_year": 2011,
+          "genres": [
+            "Thriller",
+            "Sci-Fi"
+          ],
+          "episode_tier": "14-26 (2-Cour)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/5/73199.jpg",
+          "link": "https://myanimelist.net/anime/9253/Steins_Gate"
+        },
+        {
+          "uid": 11061,
+          "title": "Hunter x Hunter (2011)",
+          "score": 9.11,
+          "weighted_score": 9.08,
+          "members": 1052761,
+          "popularity": 20,
+          "ranked": 3,
+          "episodes": 148,
+          "start_year": 2011,
+          "genres": [
+            "Action",
+            "Adventure",
+            "Fantasy",
+            "Shounen",
+            "Super Power"
+          ],
+          "episode_tier": "53+ (Mega-Series)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/11/33657.jpg",
+          "link": "https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011"
+        },
+        {
+          "uid": 32281,
+          "title": "Kimi no Na wa.",
+          "score": 9.09,
+          "weighted_score": 9.062,
+          "members": 1139878,
+          "popularity": 15,
+          "ranked": 4,
+          "episodes": 1,
+          "start_year": 2016,
+          "genres": [
+            "Romance",
+            "Supernatural",
+            "School",
+            "Drama"
+          ],
+          "episode_tier": "1 (Movie/Special)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/5/87048.jpg",
+          "link": "https://myanimelist.net/anime/32281/Kimi_no_Na_wa"
+        },
+        {
+          "uid": 38524,
+          "title": "Shingeki no Kyojin Season 3 Part 2",
+          "score": 9.07,
+          "weighted_score": 9.001,
+          "members": 446370,
+          "popularity": 175,
+          "ranked": 5,
+          "episodes": 10,
+          "start_year": 2019,
+          "genres": [
+            "Action",
+            "Drama",
+            "Fantasy",
+            "Military",
+            "Mystery",
+            "Shounen",
+            "Super Power"
+          ],
+          "episode_tier": "7-13 (1-Cour)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/1517/100633.jpg",
+          "link": "https://myanimelist.net/anime/38524/Shingeki_no_Kyojin_Season_3_Part_2"
+        },
+        {
+          "uid": 28851,
+          "title": "Koe no Katachi",
+          "score": 9.01,
+          "weighted_score": 8.974,
+          "members": 842277,
+          "popularity": 53,
+          "ranked": 10,
+          "episodes": 1,
+          "start_year": 2016,
+          "genres": [
+            "Drama",
+            "School",
+            "Shounen"
+          ],
+          "episode_tier": "1 (Movie/Special)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/1122/96435.jpg",
+          "link": "https://myanimelist.net/anime/28851/Koe_no_Katachi"
+        },
+        {
+          "uid": 28977,
+          "title": "Gintama\u00b0",
+          "score": 9.05,
+          "weighted_score": 8.942,
+          "members": 281594,
+          "popularity": 351,
+          "ranked": 6,
+          "episodes": 51,
+          "start_year": 2015,
+          "genres": [
+            "Action",
+            "Comedy",
+            "Historical",
+            "Parody",
+            "Samurai",
+            "Sci-Fi",
+            "Shounen"
+          ],
+          "episode_tier": "27-52 (Long)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/3/72078.jpg",
+          "link": "https://myanimelist.net/anime/28977/Gintama%C2%B0"
+        },
+        {
+          "uid": 9969,
+          "title": "Gintama'",
+          "score": 9.04,
+          "weighted_score": 8.931,
+          "members": 278110,
+          "popularity": 353,
+          "ranked": 7,
+          "episodes": 51,
+          "start_year": 2011,
+          "genres": [
+            "Action",
+            "Sci-Fi",
+            "Comedy",
+            "Historical",
+            "Parody",
+            "Samurai",
+            "Shounen"
+          ],
+          "episode_tier": "27-52 (Long)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/4/50361.jpg",
+          "link": "https://myanimelist.net/anime/9969/Gintama"
+        },
+        {
+          "uid": 4181,
+          "title": "Clannad: After Story",
+          "score": 8.97,
+          "weighted_score": 8.929,
+          "members": 740101,
+          "popularity": 64,
+          "ranked": 12,
+          "episodes": 24,
+          "start_year": 2008,
+          "genres": [
+            "Slice of Life",
+            "Comedy",
+            "Supernatural",
+            "Drama",
+            "Romance"
+          ],
+          "episode_tier": "14-26 (2-Cour)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/13/24647.jpg",
+          "link": "https://myanimelist.net/anime/4181/Clannad__After_Story"
+        },
+        {
+          "uid": 918,
+          "title": "Gintama",
+          "score": 8.97,
+          "weighted_score": 8.918,
+          "members": 579150,
+          "popularity": 97,
+          "ranked": 13,
+          "episodes": 201,
+          "start_year": 2006,
+          "genres": [
+            "Action",
+            "Comedy",
+            "Historical",
+            "Parody",
+            "Samurai",
+            "Sci-Fi",
+            "Shounen"
+          ],
+          "episode_tier": "53+ (Mega-Series)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/10/73274.jpg",
+          "link": "https://myanimelist.net/anime/918/Gintama"
+        },
+        {
+          "uid": 2904,
+          "title": "Code Geass: Hangyaku no Lelouch R2",
+          "score": 8.93,
+          "weighted_score": 8.9,
+          "members": 992196,
+          "popularity": 27,
+          "ranked": 17,
+          "episodes": 25,
+          "start_year": 2008,
+          "genres": [
+            "Action",
+            "Military",
+            "Sci-Fi",
+            "Super Power",
+            "Drama",
+            "Mecha"
+          ],
+          "episode_tier": "14-26 (2-Cour)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/4/9391.jpg",
+          "link": "https://myanimelist.net/anime/2904/Code_Geass__Hangyaku_no_Lelouch_R2"
+        },
+        {
+          "uid": 38000,
+          "title": "Kimetsu no Yaiba",
+          "score": 8.92,
+          "weighted_score": 8.869,
+          "members": 575037,
+          "popularity": 106,
+          "ranked": 19,
+          "episodes": 26,
+          "start_year": 2019,
+          "genres": [
+            "Action",
+            "Demons",
+            "Historical",
+            "Shounen",
+            "Supernatural"
+          ],
+          "episode_tier": "14-26 (2-Cour)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/1286/99889.jpg",
+          "link": "https://myanimelist.net/anime/38000/Kimetsu_no_Yaiba"
+        },
+        {
+          "uid": 199,
+          "title": "Sen to Chihiro no Kamikakushi",
+          "score": 8.9,
+          "weighted_score": 8.868,
+          "members": 913212,
+          "popularity": 40,
+          "ranked": 20,
+          "episodes": 1,
+          "start_year": 2001,
+          "genres": [
+            "Adventure",
+            "Supernatural",
+            "Drama"
+          ],
+          "episode_tier": "1 (Movie/Special)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/6/79597.jpg",
+          "link": "https://myanimelist.net/anime/199/Sen_to_Chihiro_no_Kamikakushi"
+        },
+        {
+          "uid": 32935,
+          "title": "Haikyuu!!: Karasuno Koukou vs. Shiratorizawa Gakuen Koukou",
+          "score": 8.94,
+          "weighted_score": 8.866,
+          "members": 395375,
+          "popularity": 223,
+          "ranked": 16,
+          "episodes": 10,
+          "start_year": 2016,
+          "genres": [
+            "Comedy",
+            "Sports",
+            "Drama",
+            "School",
+            "Shounen"
+          ],
+          "episode_tier": "7-13 (1-Cour)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/7/81992.jpg",
+          "link": "https://myanimelist.net/anime/32935/Haikyuu__Karasuno_Koukou_vs_Shiratorizawa_Gakuen_Koukou"
+        },
+        {
+          "uid": 820,
+          "title": "Ginga Eiyuu Densetsu",
+          "score": 9.03,
+          "weighted_score": 8.863,
+          "members": 175423,
+          "popularity": 620,
+          "ranked": 8,
+          "episodes": 110,
+          "start_year": 1988,
+          "genres": [
+            "Military",
+            "Sci-Fi",
+            "Space",
+            "Drama"
+          ],
+          "episode_tier": "53+ (Mega-Series)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/13/13225.jpg",
+          "link": "https://myanimelist.net/anime/820/Ginga_Eiyuu_Densetsu"
+        },
+        {
+          "uid": 35180,
+          "title": "3-gatsu no Lion 2nd Season",
+          "score": 9.02,
+          "weighted_score": 8.848,
+          "members": 169544,
+          "popularity": 657,
+          "ranked": 9,
+          "episodes": 22,
+          "start_year": 2017,
+          "genres": [
+            "Drama",
+            "Game",
+            "Seinen",
+            "Slice of Life"
+          ],
+          "episode_tier": "14-26 (2-Cour)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/3/88469.jpg",
+          "link": "https://myanimelist.net/anime/35180/3-gatsu_no_Lion_2nd_Season"
+        },
+        {
+          "uid": 37510,
+          "title": "Mob Psycho 100 II",
+          "score": 8.89,
+          "weighted_score": 8.825,
+          "members": 442310,
+          "popularity": 176,
+          "ranked": 21,
+          "episodes": 13,
+          "start_year": 2019,
+          "genres": [
+            "Action",
+            "Slice of Life",
+            "Comedy",
+            "Supernatural"
+          ],
+          "episode_tier": "7-13 (1-Cour)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/1918/96303.jpg",
+          "link": "https://myanimelist.net/anime/37510/Mob_Psycho_100_II"
+        },
+        {
+          "uid": 15417,
+          "title": "Gintama': Enchousen",
+          "score": 8.98,
+          "weighted_score": 8.807,
+          "members": 166446,
+          "popularity": 667,
+          "ranked": 11,
+          "episodes": 13,
+          "start_year": 2012,
+          "genres": [
+            "Action",
+            "Comedy",
+            "Historical",
+            "Parody",
+            "Samurai",
+            "Sci-Fi",
+            "Shounen"
+          ],
+          "episode_tier": "7-13 (1-Cour)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/6/75172.jpg",
+          "link": "https://myanimelist.net/anime/15417/Gintama__Enchousen"
+        },
+        {
+          "uid": 23273,
+          "title": "Shigatsu wa Kimi no Uso",
+          "score": 8.83,
+          "weighted_score": 8.801,
+          "members": 995473,
+          "popularity": 28,
+          "ranked": 24,
+          "episodes": 22,
+          "start_year": 2014,
+          "genres": [
+            "Drama",
+            "Music",
+            "Romance",
+            "School",
+            "Shounen"
+          ],
+          "episode_tier": "14-26 (2-Cour)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/3/67177.jpg",
+          "link": "https://myanimelist.net/anime/23273/Shigatsu_wa_Kimi_no_Uso"
+        },
+        {
+          "uid": 34599,
+          "title": "Made in Abyss",
+          "score": 8.83,
+          "weighted_score": 8.781,
+          "members": 581663,
+          "popularity": 98,
+          "ranked": 23,
+          "episodes": 13,
+          "start_year": 2017,
+          "genres": [
+            "Sci-Fi",
+            "Adventure",
+            "Mystery",
+            "Drama",
+            "Fantasy"
+          ],
+          "episode_tier": "7-13 (1-Cour)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/6/86733.jpg",
+          "link": "https://myanimelist.net/anime/34599/Made_in_Abyss"
+        }
+      ],
+      "top_by_members": [
+        {
+          "uid": 1535,
+          "title": "Death Note",
+          "score": 8.65,
+          "weighted_score": 8.636,
+          "members": 1871043,
+          "popularity": 1,
+          "ranked": 52,
+          "episodes": 37,
+          "start_year": 2006,
+          "genres": [
+            "Mystery",
+            "Police",
+            "Psychological",
+            "Supernatural",
+            "Thriller",
+            "Shounen"
+          ],
+          "episode_tier": "27-52 (Long)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/9/9453.jpg",
+          "link": "https://myanimelist.net/anime/1535/Death_Note"
+        },
+        {
+          "uid": 16498,
+          "title": "Shingeki no Kyojin",
+          "score": 8.47,
+          "weighted_score": 8.456,
+          "members": 1754979,
+          "popularity": 2,
+          "ranked": 111,
+          "episodes": 25,
+          "start_year": 2013,
+          "genres": [
+            "Action",
+            "Military",
+            "Mystery",
+            "Super Power",
+            "Drama",
+            "Fantasy",
+            "Shounen"
+          ],
+          "episode_tier": "14-26 (2-Cour)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/10/47347.jpg",
+          "link": "https://myanimelist.net/anime/16498/Shingeki_no_Kyojin"
+        },
+        {
+          "uid": 11757,
+          "title": "Sword Art Online",
+          "score": 7.49,
+          "weighted_score": 7.482,
+          "members": 1657823,
+          "popularity": 3,
+          "ranked": 1771,
+          "episodes": 25,
+          "start_year": 2012,
+          "genres": [
+            "Action",
+            "Adventure",
+            "Fantasy",
+            "Game",
+            "Romance"
+          ],
+          "episode_tier": "14-26 (2-Cour)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/11/39717.jpg",
+          "link": "https://myanimelist.net/anime/11757/Sword_Art_Online"
+        },
+        {
+          "uid": 5114,
+          "title": "Fullmetal Alchemist: Brotherhood",
+          "score": 9.23,
+          "weighted_score": 9.209,
+          "members": 1615084,
+          "popularity": 4,
+          "ranked": 1,
+          "episodes": 64,
+          "start_year": 2009,
+          "genres": [
+            "Action",
+            "Military",
+            "Adventure",
+            "Comedy",
+            "Drama",
+            "Magic",
+            "Fantasy",
+            "Shounen"
+          ],
+          "episode_tier": "53+ (Mega-Series)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/1223/96541.jpg",
+          "link": "https://myanimelist.net/anime/5114/Fullmetal_Alchemist__Brotherhood"
+        },
+        {
+          "uid": 30276,
+          "title": "One Punch Man",
+          "score": 8.68,
+          "weighted_score": 8.662,
+          "members": 1475219,
+          "popularity": 5,
+          "ranked": 50,
+          "episodes": 12,
+          "start_year": 2015,
+          "genres": [
+            "Action",
+            "Sci-Fi",
+            "Comedy",
+            "Parody",
+            "Super Power",
+            "Supernatural",
+            "Seinen"
+          ],
+          "episode_tier": "7-13 (1-Cour)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/12/76049.jpg",
+          "link": "https://myanimelist.net/anime/30276/One_Punch_Man"
+        },
+        {
+          "uid": 22319,
+          "title": "Tokyo Ghoul",
+          "score": 7.93,
+          "weighted_score": 7.916,
+          "members": 1346036,
+          "popularity": 6,
+          "ranked": 674,
+          "episodes": 12,
+          "start_year": 2014,
+          "genres": [
+            "Action",
+            "Mystery",
+            "Horror",
+            "Psychological",
+            "Supernatural",
+            "Drama",
+            "Seinen"
+          ],
+          "episode_tier": "7-13 (1-Cour)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/5/64449.jpg",
+          "link": "https://myanimelist.net/anime/22319/Tokyo_Ghoul"
+        },
+        {
+          "uid": 9253,
+          "title": "Steins;Gate",
+          "score": 9.11,
+          "weighted_score": 9.086,
+          "members": 1331710,
+          "popularity": 7,
+          "ranked": 2,
+          "episodes": 24,
+          "start_year": 2011,
+          "genres": [
+            "Thriller",
+            "Sci-Fi"
+          ],
+          "episode_tier": "14-26 (2-Cour)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/5/73199.jpg",
+          "link": "https://myanimelist.net/anime/9253/Steins_Gate"
+        },
+        {
+          "uid": 19815,
+          "title": "No Game No Life",
+          "score": 8.34,
+          "weighted_score": 8.322,
+          "members": 1291615,
+          "popularity": 8,
+          "ranked": 201,
+          "episodes": 12,
+          "start_year": 2014,
+          "genres": [
+            "Game",
+            "Adventure",
+            "Comedy",
+            "Supernatural",
+            "Ecchi",
+            "Fantasy"
+          ],
+          "episode_tier": "7-13 (1-Cour)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/5/65187.jpg",
+          "link": "https://myanimelist.net/anime/19815/No_Game_No_Life"
+        },
+        {
+          "uid": 20,
+          "title": "Naruto",
+          "score": 7.93,
+          "weighted_score": 7.916,
+          "members": 1280914,
+          "popularity": 9,
+          "ranked": 670,
+          "episodes": 220,
+          "start_year": 2002,
+          "genres": [
+            "Action",
+            "Adventure",
+            "Comedy",
+            "Super Power",
+            "Martial Arts",
+            "Shounen"
+          ],
+          "episode_tier": "53+ (Mega-Series)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/13/17405.jpg",
+          "link": "https://myanimelist.net/anime/20/Naruto"
+        },
+        {
+          "uid": 6547,
+          "title": "Angel Beats!",
+          "score": 8.25,
+          "weighted_score": 8.232,
+          "members": 1247282,
+          "popularity": 10,
+          "ranked": 284,
+          "episodes": 13,
+          "start_year": 2010,
+          "genres": [
+            "Action",
+            "Comedy",
+            "Drama",
+            "School",
+            "Supernatural"
+          ],
+          "episode_tier": "7-13 (1-Cour)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/10/22061.jpg",
+          "link": "https://myanimelist.net/anime/6547/Angel_Beats"
+        },
+        {
+          "uid": 1575,
+          "title": "Code Geass: Hangyaku no Lelouch",
+          "score": 8.76,
+          "weighted_score": 8.737,
+          "members": 1231546,
+          "popularity": 11,
+          "ranked": 31,
+          "episodes": 25,
+          "start_year": 2006,
+          "genres": [
+            "Action",
+            "Military",
+            "Sci-Fi",
+            "Super Power",
+            "Drama",
+            "Mecha",
+            "School"
+          ],
+          "episode_tier": "14-26 (2-Cour)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/5/50331.jpg",
+          "link": "https://myanimelist.net/anime/1575/Code_Geass__Hangyaku_no_Lelouch"
+        },
+        {
+          "uid": 31964,
+          "title": "Boku no Hero Academia",
+          "score": 8.35,
+          "weighted_score": 8.331,
+          "members": 1223690,
+          "popularity": 12,
+          "ranked": 191,
+          "episodes": 13,
+          "start_year": 2016,
+          "genres": [
+            "Action",
+            "Comedy",
+            "School",
+            "Shounen",
+            "Super Power"
+          ],
+          "episode_tier": "7-13 (1-Cour)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/10/78745.jpg",
+          "link": "https://myanimelist.net/anime/31964/Boku_no_Hero_Academia"
+        },
+        {
+          "uid": 10620,
+          "title": "Mirai Nikki",
+          "score": 7.74,
+          "weighted_score": 7.727,
+          "members": 1205275,
+          "popularity": 13,
+          "ranked": 1043,
+          "episodes": 26,
+          "start_year": 2011,
+          "genres": [
+            "Action",
+            "Mystery",
+            "Psychological",
+            "Shounen",
+            "Supernatural",
+            "Thriller"
+          ],
+          "episode_tier": "14-26 (2-Cour)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/13/33465.jpg",
+          "link": "https://myanimelist.net/anime/10620/Mirai_Nikki"
+        },
+        {
+          "uid": 4224,
+          "title": "Toradora!",
+          "score": 8.34,
+          "weighted_score": 8.32,
+          "members": 1153720,
+          "popularity": 14,
+          "ranked": 204,
+          "episodes": 25,
+          "start_year": 2008,
+          "genres": [
+            "Slice of Life",
+            "Comedy",
+            "Romance",
+            "School"
+          ],
+          "episode_tier": "14-26 (2-Cour)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/13/22128.jpg",
+          "link": "https://myanimelist.net/anime/4224/Toradora"
+        },
+        {
+          "uid": 32281,
+          "title": "Kimi no Na wa.",
+          "score": 9.09,
+          "weighted_score": 9.062,
+          "members": 1139878,
+          "popularity": 15,
+          "ranked": 4,
+          "episodes": 1,
+          "start_year": 2016,
+          "genres": [
+            "Romance",
+            "Supernatural",
+            "School",
+            "Drama"
+          ],
+          "episode_tier": "1 (Movie/Special)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/5/87048.jpg",
+          "link": "https://myanimelist.net/anime/32281/Kimi_no_Na_wa"
+        },
+        {
+          "uid": 20507,
+          "title": "Noragami",
+          "score": 8.1,
+          "weighted_score": 8.082,
+          "members": 1125472,
+          "popularity": 16,
+          "ranked": 445,
+          "episodes": 12,
+          "start_year": 2014,
+          "genres": [
+            "Action",
+            "Adventure",
+            "Comedy",
+            "Supernatural",
+            "Shounen"
+          ],
+          "episode_tier": "7-13 (1-Cour)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/9/77809.jpg",
+          "link": "https://myanimelist.net/anime/20507/Noragami"
+        },
+        {
+          "uid": 9919,
+          "title": "Ao no Exorcist",
+          "score": 7.74,
+          "weighted_score": 7.725,
+          "members": 1085158,
+          "popularity": 17,
+          "ranked": 1030,
+          "episodes": 25,
+          "start_year": 2011,
+          "genres": [
+            "Action",
+            "Demons",
+            "Fantasy",
+            "Shounen",
+            "Supernatural"
+          ],
+          "episode_tier": "14-26 (2-Cour)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/10/75195.jpg",
+          "link": "https://myanimelist.net/anime/9919/Ao_no_Exorcist"
+        },
+        {
+          "uid": 21881,
+          "title": "Sword Art Online II",
+          "score": 7.05,
+          "weighted_score": 7.043,
+          "members": 1077494,
+          "popularity": 18,
+          "ranked": 3618,
+          "episodes": 24,
+          "start_year": 2014,
+          "genres": [
+            "Action",
+            "Game",
+            "Adventure",
+            "Romance",
+            "Fantasy"
+          ],
+          "episode_tier": "14-26 (2-Cour)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/11/65185.jpg",
+          "link": "https://myanimelist.net/anime/21881/Sword_Art_Online_II"
+        },
+        {
+          "uid": 1735,
+          "title": "Naruto: Shippuuden",
+          "score": 8.2,
+          "weighted_score": 8.18,
+          "members": 1059649,
+          "popularity": 19,
+          "ranked": 318,
+          "episodes": 500,
+          "start_year": 2007,
+          "genres": [
+            "Action",
+            "Adventure",
+            "Comedy",
+            "Super Power",
+            "Martial Arts",
+            "Shounen"
+          ],
+          "episode_tier": "53+ (Mega-Series)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/5/17407.jpg",
+          "link": "https://myanimelist.net/anime/1735/Naruto__Shippuuden"
+        },
+        {
+          "uid": 11061,
+          "title": "Hunter x Hunter (2011)",
+          "score": 9.11,
+          "weighted_score": 9.08,
+          "members": 1052761,
+          "popularity": 20,
+          "ranked": 3,
+          "episodes": 148,
+          "start_year": 2011,
+          "genres": [
+            "Action",
+            "Adventure",
+            "Fantasy",
+            "Shounen",
+            "Super Power"
+          ],
+          "episode_tier": "53+ (Mega-Series)",
+          "quadrant": "Blockbuster",
+          "img_url": "https://cdn.myanimelist.net/images/anime/11/33657.jpg",
+          "link": "https://myanimelist.net/anime/11061/Hunter_x_Hunter_2011"
+        }
+      ],
+      "hidden_gems": [
+        {
+          "uid": 37828,
+          "title": "Bokura no Nanokakan Sensou",
+          "score": 8.38,
+          "weighted_score": 7.253,
+          "members": 9387,
+          "popularity": 4453,
+          "ranked": 11672,
+          "episodes": null,
+          "start_year": 2019,
+          "genres": [
+            "Action",
+            "Comedy",
+            "Drama",
+            "Thriller"
+          ],
+          "episode_tier": "Unknown",
+          "quadrant": "Hidden Gem",
+          "img_url": "https://cdn.myanimelist.net/images/anime/1887/103944.jpg",
+          "link": "https://myanimelist.net/anime/37828/Bokura_no_Nanokakan_Sensou"
+        },
+        {
+          "uid": 40080,
+          "title": "Quanzhi Gaoshou zhi Dianfeng Rongyao",
+          "score": 8.31,
+          "weighted_score": 7.261,
+          "members": 10177,
+          "popularity": 4310,
+          "ranked": 226,
+          "episodes": 1,
+          "start_year": 2019,
+          "genres": [
+            "Unknown"
+          ],
+          "episode_tier": "1 (Movie/Special)",
+          "quadrant": "Hidden Gem",
+          "img_url": "https://cdn.myanimelist.net/images/anime/1960/102480.jpg",
+          "link": "https://myanimelist.net/anime/40080/Quanzhi_Gaoshou_zhi_Dianfeng_Rongyao"
+        },
+        {
+          "uid": 39112,
+          "title": "Kawaki wo Ameku",
+          "score": 8.25,
+          "weighted_score": 7.229,
+          "members": 10094,
+          "popularity": 4348,
+          "ranked": 288,
+          "episodes": 1,
+          "start_year": 2019,
+          "genres": [
+            "Music"
+          ],
+          "episode_tier": "1 (Movie/Special)",
+          "quadrant": "Hidden Gem",
+          "img_url": "https://cdn.myanimelist.net/images/anime/1541/98685.jpg",
+          "link": "https://myanimelist.net/anime/39112/Kawaki_wo_Ameku"
+        },
+        {
+          "uid": 34376,
+          "title": "Yuuki Yuuna wa Yuusha de Aru: Washio Sumi no Shou 3 - Yakusoku",
+          "score": 8.2,
+          "weighted_score": 7.178,
+          "members": 9509,
+          "popularity": 4441,
+          "ranked": 323,
+          "episodes": 1,
+          "start_year": 2017,
+          "genres": [
+            "Drama",
+            "Fantasy",
+            "Magic",
+            "Slice of Life"
+          ],
+          "episode_tier": "1 (Movie/Special)",
+          "quadrant": "Hidden Gem",
+          "img_url": "https://cdn.myanimelist.net/images/anime/7/86984.jpg",
+          "link": "https://myanimelist.net/anime/34376/Yuuki_Yuuna_wa_Yuusha_de_Aru__Washio_Sumi_no_Shou_3_-_Yakusoku"
+        },
+        {
+          "uid": 1382,
+          "title": "Yuusha-Ou GaoGaiGar Final",
+          "score": 8.17,
+          "weighted_score": 7.028,
+          "members": 6966,
+          "popularity": 5024,
+          "ranked": 362,
+          "episodes": 8,
+          "start_year": 2000,
+          "genres": [
+            "Adventure",
+            "Drama",
+            "Mecha",
+            "Sci-Fi",
+            "Shounen"
+          ],
+          "episode_tier": "7-13 (1-Cour)",
+          "quadrant": "Hidden Gem",
+          "img_url": "https://cdn.myanimelist.net/images/anime/1735/95499.jpg",
+          "link": "https://myanimelist.net/anime/1382/Yuusha-Ou_GaoGaiGar_Final"
+        },
+        {
+          "uid": 17739,
+          "title": "Hidamari Sketch: Sae Hiro Sotsugyou-hen",
+          "score": 8.15,
+          "weighted_score": 7.161,
+          "members": 9614,
+          "popularity": 4414,
+          "ranked": 388,
+          "episodes": 2,
+          "start_year": 2013,
+          "genres": [
+            "Slice of Life",
+            "Comedy",
+            "School",
+            "Seinen"
+          ],
+          "episode_tier": "2-6 (OVA/Short)",
+          "quadrant": "Hidden Gem",
+          "img_url": "https://cdn.myanimelist.net/images/anime/3/72754.jpg",
+          "link": "https://myanimelist.net/anime/17739/Hidamari_Sketch__Sae_Hiro_Sotsugyou-hen"
+        },
+        {
+          "uid": 36371,
+          "title": "Ginga Eiyuu Densetsu: Die Neue These - Seiran 3",
+          "score": 8.14,
+          "weighted_score": 7.082,
+          "members": 8109,
+          "popularity": 4735,
+          "ranked": 404,
+          "episodes": 4,
+          "start_year": 2019,
+          "genres": [
+            "Action",
+            "Drama",
+            "Military",
+            "Sci-Fi",
+            "Space"
+          ],
+          "episode_tier": "2-6 (OVA/Short)",
+          "quadrant": "Hidden Gem",
+          "img_url": "https://cdn.myanimelist.net/images/anime/1782/103917.jpg",
+          "link": "https://myanimelist.net/anime/36371/Ginga_Eiyuu_Densetsu__Die_Neue_These_-_Seiran_3"
+        },
+        {
+          "uid": 29831,
+          "title": "Tamayura: Sotsugyou Shashin Part 4 - Ashita",
+          "score": 8.13,
+          "weighted_score": 6.988,
+          "members": 6564,
+          "popularity": 5155,
+          "ranked": 418,
+          "episodes": 1,
+          "start_year": 2016,
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Slice of Life"
+          ],
+          "episode_tier": "1 (Movie/Special)",
+          "quadrant": "Hidden Gem",
+          "img_url": "https://cdn.myanimelist.net/images/anime/7/78572.jpg",
+          "link": "https://myanimelist.net/anime/29831/Tamayura__Sotsugyou_Shashin_Part_4_-_Ashita"
+        },
+        {
+          "uid": 2004,
+          "title": "Hanada Shounen-shi",
+          "score": 8.09,
+          "weighted_score": 7.155,
+          "members": 10104,
+          "popularity": 4324,
+          "ranked": 457,
+          "episodes": 25,
+          "start_year": 2002,
+          "genres": [
+            "Slice of Life",
+            "Comedy",
+            "Supernatural",
+            "Drama",
+            "Seinen"
+          ],
+          "episode_tier": "14-26 (2-Cour)",
+          "quadrant": "Hidden Gem",
+          "img_url": "https://cdn.myanimelist.net/images/anime/2/87319.jpg",
+          "link": "https://myanimelist.net/anime/2004/Hanada_Shounen-shi"
+        },
+        {
+          "uid": 39592,
+          "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
+          "score": 8.08,
+          "weighted_score": 6.866,
+          "members": 5000,
+          "popularity": 5844,
+          "ranked": 474,
+          "episodes": 13,
+          "start_year": 2019,
+          "genres": [
+            "Action",
+            "Military",
+            "Sci-Fi",
+            "Space",
+            "Mecha",
+            "Shounen"
+          ],
+          "episode_tier": "7-13 (1-Cour)",
+          "quadrant": "Hidden Gem",
+          "img_url": "https://cdn.myanimelist.net/images/anime/1897/100015.jpg",
+          "link": "https://myanimelist.net/anime/39592/Mobile_Suit_Gundam__The_Origin_-_Advent_of_the_Red_Comet"
+        },
+        {
+          "uid": 36963,
+          "title": "IDOLiSH7 Vibrato",
+          "score": 8.08,
+          "weighted_score": 6.892,
+          "members": 5366,
+          "popularity": 5625,
+          "ranked": 468,
+          "episodes": 8,
+          "start_year": 2018,
+          "genres": [
+            "Music"
+          ],
+          "episode_tier": "7-13 (1-Cour)",
+          "quadrant": "Hidden Gem",
+          "img_url": "https://cdn.myanimelist.net/images/anime/1131/90676.jpg",
+          "link": "https://myanimelist.net/anime/36963/IDOLiSH7_Vibrato"
+        },
+        {
+          "uid": 9204,
+          "title": "Omae Umasou da na",
+          "score": 8.06,
+          "weighted_score": 7.19,
+          "members": 11330,
+          "popularity": 4127,
+          "ranked": 502,
+          "episodes": 1,
+          "start_year": 2010,
+          "genres": [
+            "Action",
+            "Adventure",
+            "Fantasy",
+            "Kids"
+          ],
+          "episode_tier": "1 (Movie/Special)",
+          "quadrant": "Hidden Gem",
+          "img_url": "https://cdn.myanimelist.net/images/anime/11/27167.jpg",
+          "link": "https://myanimelist.net/anime/9204/Omae_Umasou_da_na"
+        },
+        {
+          "uid": 40211,
+          "title": "Luo Xiao Hei Zhan Ji (Movie)",
+          "score": 8.03,
+          "weighted_score": 6.497,
+          "members": 1146,
+          "popularity": 9257,
+          "ranked": 546,
+          "episodes": 1,
+          "start_year": 2019,
+          "genres": [
+            "Drama",
+            "Supernatural"
+          ],
+          "episode_tier": "1 (Movie/Special)",
+          "quadrant": "Hidden Gem",
+          "img_url": "https://cdn.myanimelist.net/images/anime/1957/102430.jpg",
+          "link": "https://myanimelist.net/anime/40211/Luo_Xiao_Hei_Zhan_Ji_Movie"
+        },
+        {
+          "uid": 39392,
+          "title": "Master Piece The Animation",
+          "score": 8.03,
+          "weighted_score": 6.742,
+          "members": 3584,
+          "popularity": 6572,
+          "ranked": null,
+          "episodes": null,
+          "start_year": 2019,
+          "genres": [
+            "Hentai"
+          ],
+          "episode_tier": "Unknown",
+          "quadrant": "Hidden Gem",
+          "img_url": "https://cdn.myanimelist.net/images/anime/1195/101107.jpg",
+          "link": "https://myanimelist.net/anime/39392/Master_Piece_The_Animation"
+        },
+        {
+          "uid": 3907,
+          "title": "Ginga Sengoku Gunyuuden Rai",
+          "score": 8.03,
+          "weighted_score": 7.109,
+          "members": 9673,
+          "popularity": 4394,
+          "ranked": 528,
+          "episodes": 52,
+          "start_year": 1994,
+          "genres": [
+            "Sci-Fi",
+            "Adventure",
+            "Space",
+            "Romance",
+            "Shounen"
+          ],
+          "episode_tier": "27-52 (Long)",
+          "quadrant": "Hidden Gem",
+          "img_url": "https://cdn.myanimelist.net/images/anime/6/30829.jpg",
+          "link": "https://myanimelist.net/anime/3907/Ginga_Sengoku_Gunyuuden_Rai"
+        },
+        {
+          "uid": 34375,
+          "title": "Yuuki Yuuna wa Yuusha de Aru: Washio Sumi no Shou 2 - Tamashii",
+          "score": 8.01,
+          "weighted_score": 7.088,
+          "members": 9399,
+          "popularity": 4460,
+          "ranked": 577,
+          "episodes": 1,
+          "start_year": 2017,
+          "genres": [
+            "Drama",
+            "Fantasy",
+            "Magic",
+            "Slice of Life"
+          ],
+          "episode_tier": "1 (Movie/Special)",
+          "quadrant": "Hidden Gem",
+          "img_url": "https://cdn.myanimelist.net/images/anime/9/86480.jpg",
+          "link": "https://myanimelist.net/anime/34375/Yuuki_Yuuna_wa_Yuusha_de_Aru__Washio_Sumi_no_Shou_2_-_Tamashii"
+        },
+        {
+          "uid": 2618,
+          "title": "Takarajima",
+          "score": 8.01,
+          "weighted_score": 7.17,
+          "members": 11447,
+          "popularity": 4101,
+          "ranked": 573,
+          "episodes": 26,
+          "start_year": 1978,
+          "genres": [
+            "Adventure",
+            "Mystery",
+            "Historical",
+            "Drama"
+          ],
+          "episode_tier": "14-26 (2-Cour)",
+          "quadrant": "Hidden Gem",
+          "img_url": "https://cdn.myanimelist.net/images/anime/11/56123.jpg",
+          "link": "https://myanimelist.net/anime/2618/Takarajima"
+        },
+        {
+          "uid": 38917,
+          "title": "Tong Ling Fei",
+          "score": 8.0,
+          "weighted_score": 7.013,
+          "members": 7880,
+          "popularity": 4821,
+          "ranked": 590,
+          "episodes": 16,
+          "start_year": 2018,
+          "genres": [
+            "Comedy",
+            "Historical",
+            "Drama",
+            "Romance"
+          ],
+          "episode_tier": "14-26 (2-Cour)",
+          "quadrant": "Hidden Gem",
+          "img_url": "https://cdn.myanimelist.net/images/anime/1066/103049.jpg",
+          "link": "https://myanimelist.net/anime/38917/Tong_Ling_Fei"
+        },
+        {
+          "uid": 36370,
+          "title": "Ginga Eiyuu Densetsu: Die Neue These - Seiran 2",
+          "score": 8.0,
+          "weighted_score": 7.053,
+          "members": 8711,
+          "popularity": 4598,
+          "ranked": 598,
+          "episodes": 4,
+          "start_year": 2019,
+          "genres": [
+            "Action",
+            "Drama",
+            "Military",
+            "Sci-Fi",
+            "Space"
+          ],
+          "episode_tier": "2-6 (OVA/Short)",
+          "quadrant": "Hidden Gem",
+          "img_url": "https://cdn.myanimelist.net/images/anime/1215/103351.jpg",
+          "link": "https://myanimelist.net/anime/36370/Ginga_Eiyuu_Densetsu__Die_Neue_These_-_Seiran_2"
+        },
+        {
+          "uid": 6582,
+          "title": "Tentai Senshi Sunred 2nd Season",
+          "score": 7.98,
+          "weighted_score": 6.92,
+          "members": 6317,
+          "popularity": 5234,
+          "ranked": 614,
+          "episodes": 26,
+          "start_year": 2009,
+          "genres": [
+            "Comedy",
+            "Parody",
+            "Seinen",
+            "Super Power"
+          ],
+          "episode_tier": "14-26 (2-Cour)",
+          "quadrant": "Hidden Gem",
+          "img_url": "https://cdn.myanimelist.net/images/anime/7/15051.jpg",
+          "link": "https://myanimelist.net/anime/6582/Tentai_Senshi_Sunred_2nd_Season"
+        }
+      ]
+    }
+  },
+  "diagnostic": {
+    "quadrant_summary": [
+      {
+        "quadrant": "Blockbuster",
+        "count": 2697,
+        "share_pct": 16.63,
+        "mean_score": 7.644,
+        "median_score": 7.57,
+        "mean_members": 132639.5,
+        "median_members": 59944.0,
+        "mean_episodes": 15.7
+      },
+      {
+        "quadrant": "Hidden Gem",
+        "count": 1317,
+        "share_pct": 8.12,
+        "mean_score": 7.365,
+        "median_score": 7.29,
+        "mean_members": 4521.5,
+        "median_members": 3993.0,
+        "mean_episodes": 13.2
+      },
+      {
+        "quadrant": "Long-Tail Niche",
+        "count": 10589,
+        "share_pct": 65.3,
+        "mean_score": 5.868,
+        "median_score": 5.99,
+        "mean_members": 1699.4,
+        "median_members": 581.0,
+        "mean_episodes": 10.6
+      },
+      {
+        "quadrant": "Mainstream Polarizer",
+        "count": 1272,
+        "share_pct": 7.84,
+        "mean_score": 6.524,
+        "median_score": 6.65,
+        "mean_members": 48984.9,
+        "median_members": 27180.0,
+        "mean_episodes": 11.1
+      },
+      {
+        "quadrant": "Unscored",
+        "count": 341,
+        "share_pct": 2.1,
+        "mean_score": null,
+        "median_score": null,
+        "mean_members": 10096.0,
+        "median_members": 2372.0,
+        "mean_episodes": 2.9
+      }
+    ],
+    "missing_ranked_diagnosis": {
+      "total_unranked": 1663,
+      "unranked_with_hentai_tag": 1294,
+      "unranked_without_score": 341,
+      "unranked_remaining_other": 33,
+      "hentai_unranked_pct": 100.0,
+      "top_unranked_genres": [
+        {
+          "genre": "Hentai",
+          "unranked_count": 1295
+        },
+        {
+          "genre": "Comedy",
+          "unranked_count": 168
+        },
+        {
+          "genre": "Fantasy",
+          "unranked_count": 164
+        },
+        {
+          "genre": "Action",
+          "unranked_count": 159
+        },
+        {
+          "genre": "School",
+          "unranked_count": 126
+        },
+        {
+          "genre": "Drama",
+          "unranked_count": 116
+        },
+        {
+          "genre": "Supernatural",
+          "unranked_count": 111
+        },
+        {
+          "genre": "Romance",
+          "unranked_count": 110
+        },
+        {
+          "genre": "Sci-Fi",
+          "unranked_count": 100
+        },
+        {
+          "genre": "Demons",
+          "unranked_count": 77
+        }
+      ]
+    },
+    "cult_classics_divergence": [
+      {
+        "uid": 39197,
+        "title": "Karrimor Mountain Club",
+        "score": 7.35,
+        "members": 153,
+        "popularity_rank": 14302,
+        "score_rank": 2328,
+        "rank_divergence": 11974
+      },
+      {
+        "uid": 17605,
+        "title": "Mr. Pen Pen II",
+        "score": 8.24,
+        "members": 306,
+        "popularity_rank": 12198,
+        "score_rank": 298,
+        "rank_divergence": 11900
+      },
+      {
+        "uid": 35628,
+        "title": "Honoo no Alpenrose: Ai no Symphony Ongaku-hen",
+        "score": 8.26,
+        "members": 314,
+        "popularity_rank": 12128,
+        "score_rank": 274,
+        "rank_divergence": 11854
+      },
+      {
+        "uid": 39621,
+        "title": "Mahou no LumiTear",
+        "score": 8.34,
+        "members": 349,
+        "popularity_rank": 12046,
+        "score_rank": 200,
+        "rank_divergence": 11846
+      },
+      {
+        "uid": 25363,
+        "title": "Gensei Shugoshin P-hyoro Ikka OVA",
+        "score": 8.2,
+        "members": 388,
+        "popularity_rank": 11864,
+        "score_rank": 315,
+        "rank_divergence": 11549
+      },
+      {
+        "uid": 9175,
+        "title": "Tsuruhime Ja!",
+        "score": 8.27,
+        "members": 354,
+        "popularity_rank": 11782,
+        "score_rank": 270,
+        "rank_divergence": 11512
+      },
+      {
+        "uid": 17603,
+        "title": "Mr. Pen Pen",
+        "score": 8.2,
+        "members": 366,
+        "popularity_rank": 11813,
+        "score_rank": 317,
+        "rank_divergence": 11496
+      },
+      {
+        "uid": 23983,
+        "title": "Fuichin-san",
+        "score": 8.01,
+        "members": 334,
+        "popularity_rank": 11929,
+        "score_rank": 558,
+        "rank_divergence": 11371
+      },
+      {
+        "uid": 26117,
+        "title": "Kokoroya",
+        "score": 8.15,
+        "members": 366,
+        "popularity_rank": 11749,
+        "score_rank": 394,
+        "rank_divergence": 11355
+      },
+      {
+        "uid": 30298,
+        "title": "Mahou no Princess Minky Momo: Yume wo Dakishimete Specials",
+        "score": 8.26,
+        "members": 398,
+        "popularity_rank": 11591,
+        "score_rank": 281,
+        "rank_divergence": 11310
+      }
+    ],
+    "overhyped_divergence": [
+      {
+        "uid": 19315,
+        "title": "Pupa",
+        "score": 3.6,
+        "members": 125402,
+        "popularity_rank": 899,
+        "score_rank": 11430,
+        "rank_divergence": -10531
+      },
+      {
+        "uid": 36027,
+        "title": "Ousama Game The Animation",
+        "score": 5.12,
+        "members": 138290,
+        "popularity_rank": 807,
+        "score_rank": 10737,
+        "rank_divergence": -9930
+      },
+      {
+        "uid": 38656,
+        "title": "Darwin's Game",
+        "score": 8.05,
+        "members": 33347,
+        "popularity_rank": 2429,
+        "score_rank": 11874,
+        "rank_divergence": -9445
+      },
+      {
+        "uid": 413,
+        "title": "Hametsu no Mars",
+        "score": 2.33,
+        "members": 40946,
+        "popularity_rank": 2153,
+        "score_rank": 11481,
+        "rank_divergence": -9328
+      },
+      {
+        "uid": 36632,
+        "title": "Ore ga Suki nano wa Imouto dakedo Imouto ja Nai",
+        "score": 5.05,
+        "members": 68689,
+        "popularity_rank": 1530,
+        "score_rank": 10824,
+        "rank_divergence": -9294
+      },
+      {
+        "uid": 37823,
+        "title": "Conception",
+        "score": 4.94,
+        "members": 60108,
+        "popularity_rank": 1671,
+        "score_rank": 10954,
+        "rank_divergence": -9283
+      },
+      {
+        "uid": 21305,
+        "title": "Trick or Alice",
+        "score": 6.31,
+        "members": 6932,
+        "popularity_rank": 5033,
+        "score_rank": 14292,
+        "rank_divergence": -9259
+      },
+      {
+        "uid": 31904,
+        "title": "Big Order (TV)",
+        "score": 5.49,
+        "members": 149616,
+        "popularity_rank": 743,
+        "score_rank": 9912,
+        "rank_divergence": -9169
+      },
+      {
+        "uid": 39235,
+        "title": "Ni no Kuni",
+        "score": 7.27,
+        "members": 11059,
+        "popularity_rank": 4158,
+        "score_rank": 13265,
+        "rank_divergence": -9107
+      },
+      {
+        "uid": 17513,
+        "title": "Diabolik Lovers",
+        "score": 5.6,
+        "members": 183690,
+        "popularity_rank": 594,
+        "score_rank": 9596,
+        "rank_divergence": -9002
+      }
+    ],
+    "era_diagnostics": [
+      {
+        "era": "Classic (<2000)",
+        "count": 4268,
+        "mean_score": 6.159,
+        "median_members": 639.0,
+        "mean_members": 6862.0,
+        "pct_short_format_1_to_13_ep": 76.1
+      },
+      {
+        "era": "Digital Transition (2000-2009)",
+        "count": 4049,
+        "mean_score": 6.435,
+        "median_members": 3182.0,
+        "mean_members": 28972.4,
+        "pct_short_format_1_to_13_ep": 80.24
+      },
+      {
+        "era": "Streaming Era (2010+)",
+        "count": 7626,
+        "mean_score": 6.413,
+        "median_members": 3532.5,
+        "mean_members": 39334.2,
+        "pct_short_format_1_to_13_ep": 83.49
+      }
+    ],
+    "adult_vs_mainstream": [
+      {
+        "segment": "Mainstream (Non-Hentai)",
+        "count": 14586,
+        "mean_score": 6.362,
+        "median_score": 6.39,
+        "median_members": 1574.0
+      },
+      {
+        "segment": "Hentai",
+        "count": 1289,
+        "mean_score": 6.174,
+        "median_score": 6.24,
+        "median_members": 3137.0
+      }
+    ]
+  },
+  "statistical": {
+    "normality_tests": {
+      "score": {
+        "statistic": 155.3483,
+        "p_value": 1.8473266873165548e-34,
+        "is_normal_alpha_05": false
+      },
+      "members": {
+        "statistic": 20949.9725,
+        "p_value": 0.0,
+        "is_normal_alpha_05": false
+      },
+      "log_members": {
+        "statistic": 1320.6565,
+        "p_value": 1.6714241556884942e-287,
+        "is_normal_alpha_05": false
+      }
+    },
+    "score_correlations": [
+      {
+        "feature": "ranked",
+        "n": 14553,
+        "spearman_rho": -0.8278,
+        "spearman_p_value": 0.0,
+        "pearson_r": -0.8023
+      },
+      {
+        "feature": "members",
+        "n": 15875,
+        "spearman_rho": 0.6817,
+        "spearman_p_value": 0.0,
+        "pearson_r": 0.3914
+      },
+      {
+        "feature": "log_members",
+        "n": 15875,
+        "spearman_rho": 0.6817,
+        "spearman_p_value": 0.0,
+        "pearson_r": 0.6742
+      },
+      {
+        "feature": "popularity",
+        "n": 15875,
+        "spearman_rho": -0.6814,
+        "spearman_p_value": 0.0,
+        "pearson_r": -0.6611
+      },
+      {
+        "feature": "genre_count",
+        "n": 15875,
+        "spearman_rho": 0.4635,
+        "spearman_p_value": 0.0,
+        "pearson_r": 0.4436
+      },
+      {
+        "feature": "synopsis_word_count",
+        "n": 15875,
+        "spearman_rho": 0.3515,
+        "spearman_p_value": 0.0,
+        "pearson_r": 0.3691
+      },
+      {
+        "feature": "episodes",
+        "n": 15613,
+        "spearman_rho": 0.2677,
+        "spearman_p_value": 2.099489607151564e-254,
+        "pearson_r": 0.0618
+      },
+      {
+        "feature": "start_year",
+        "n": 15742,
+        "spearman_rho": 0.1185,
+        "spearman_p_value": 2.531586102704556e-50,
+        "pearson_r": 0.1761
+      }
+    ],
+    "spearman_matrix": {
+      "score": {
+        "score": 1.0,
+        "members": 0.6817,
+        "log_members": 0.6817,
+        "episodes": 0.2677,
+        "popularity": -0.6814,
+        "ranked": -0.8278,
+        "start_year": 0.1185,
+        "genre_count": 0.4635,
+        "synopsis_word_count": 0.3515
+      },
+      "members": {
+        "score": 0.6817,
+        "members": 1.0,
+        "log_members": 1.0,
+        "episodes": 0.3027,
+        "popularity": -1.0,
+        "ranked": -0.8448,
+        "start_year": 0.211,
+        "genre_count": 0.4925,
+        "synopsis_word_count": 0.4846
+      },
+      "log_members": {
+        "score": 0.6817,
+        "members": 1.0,
+        "log_members": 1.0,
+        "episodes": 0.3027,
+        "popularity": -1.0,
+        "ranked": -0.8448,
+        "start_year": 0.211,
+        "genre_count": 0.4925,
+        "synopsis_word_count": 0.4846
+      },
+      "episodes": {
+        "score": 0.2677,
+        "members": 0.3027,
+        "log_members": 0.3027,
+        "episodes": 1.0,
+        "popularity": -0.3028,
+        "ranked": -0.2516,
+        "start_year": 0.0469,
+        "genre_count": 0.2507,
+        "synopsis_word_count": 0.304
+      },
+      "popularity": {
+        "score": -0.6814,
+        "members": -1.0,
+        "log_members": -1.0,
+        "episodes": -0.3028,
+        "popularity": 1.0,
+        "ranked": 0.8446,
+        "start_year": -0.21,
+        "genre_count": -0.4925,
+        "synopsis_word_count": -0.4849
+      },
+      "ranked": {
+        "score": -0.8278,
+        "members": -0.8448,
+        "log_members": -0.8448,
+        "episodes": -0.2516,
+        "popularity": 0.8446,
+        "ranked": 1.0,
+        "start_year": -0.119,
+        "genre_count": -0.5193,
+        "synopsis_word_count": -0.4258
+      },
+      "start_year": {
+        "score": 0.1185,
+        "members": 0.211,
+        "log_members": 0.211,
+        "episodes": 0.0469,
+        "popularity": -0.21,
+        "ranked": -0.119,
+        "start_year": 1.0,
+        "genre_count": -0.0425,
+        "synopsis_word_count": -0.0465
+      },
+      "genre_count": {
+        "score": 0.4635,
+        "members": 0.4925,
+        "log_members": 0.4925,
+        "episodes": 0.2507,
+        "popularity": -0.4925,
+        "ranked": -0.5193,
+        "start_year": -0.0425,
+        "genre_count": 1.0,
+        "synopsis_word_count": 0.3436
+      },
+      "synopsis_word_count": {
+        "score": 0.3515,
+        "members": 0.4846,
+        "log_members": 0.4846,
+        "episodes": 0.304,
+        "popularity": -0.4849,
+        "ranked": -0.4258,
+        "start_year": -0.0465,
+        "genre_count": 0.3436,
+        "synopsis_word_count": 1.0
+      }
+    },
+    "pearson_matrix": {
+      "score": {
+        "score": 1.0,
+        "members": 0.3914,
+        "log_members": 0.6742,
+        "episodes": 0.0618,
+        "popularity": -0.6611,
+        "ranked": -0.8023,
+        "start_year": 0.1761,
+        "genre_count": 0.4436,
+        "synopsis_word_count": 0.3691
+      },
+      "members": {
+        "score": 0.3914,
+        "members": 1.0,
+        "log_members": 0.5531,
+        "episodes": 0.0538,
+        "popularity": -0.4415,
+        "ranked": -0.3871,
+        "start_year": 0.1313,
+        "genre_count": 0.2962,
+        "synopsis_word_count": 0.3794
+      },
+      "log_members": {
+        "score": 0.6742,
+        "members": 0.5531,
+        "log_members": 1.0,
+        "episodes": 0.0303,
+        "popularity": -0.9879,
+        "ranked": -0.83,
+        "start_year": 0.2609,
+        "genre_count": 0.5032,
+        "synopsis_word_count": 0.5183
+      },
+      "episodes": {
+        "score": 0.0618,
+        "members": 0.0538,
+        "log_members": 0.0303,
+        "episodes": 1.0,
+        "popularity": -0.0259,
+        "ranked": -0.0484,
+        "start_year": -0.0662,
+        "genre_count": 0.056,
+        "synopsis_word_count": 0.0748
+      },
+      "popularity": {
+        "score": -0.6611,
+        "members": -0.4415,
+        "log_members": -0.9879,
+        "episodes": -0.0259,
+        "popularity": 1.0,
+        "ranked": 0.8429,
+        "start_year": -0.2533,
+        "genre_count": -0.4907,
+        "synopsis_word_count": -0.4893
+      },
+      "ranked": {
+        "score": -0.8023,
+        "members": -0.3871,
+        "log_members": -0.83,
+        "episodes": -0.0484,
+        "popularity": 0.8429,
+        "ranked": 1.0,
+        "start_year": -0.1781,
+        "genre_count": -0.5031,
+        "synopsis_word_count": -0.4317
+      },
+      "start_year": {
+        "score": 0.1761,
+        "members": 0.1313,
+        "log_members": 0.2609,
+        "episodes": -0.0662,
+        "popularity": -0.2533,
+        "ranked": -0.1781,
+        "start_year": 1.0,
+        "genre_count": 0.0336,
+        "synopsis_word_count": 0.0417
+      },
+      "genre_count": {
+        "score": 0.4436,
+        "members": 0.2962,
+        "log_members": 0.5032,
+        "episodes": 0.056,
+        "popularity": -0.4907,
+        "ranked": -0.5031,
+        "start_year": 0.0336,
+        "genre_count": 1.0,
+        "synopsis_word_count": 0.3368
+      },
+      "synopsis_word_count": {
+        "score": 0.3691,
+        "members": 0.3794,
+        "log_members": 0.5183,
+        "episodes": 0.0748,
+        "popularity": -0.4893,
+        "ranked": -0.4317,
+        "start_year": 0.0417,
+        "genre_count": 0.3368,
+        "synopsis_word_count": 1.0
+      }
+    },
+    "hypothesis_tests": {
+      "kruskal_score_by_episode_tier": {
+        "statistic": 1252.859,
+        "p_value": 1.0419163116266719e-268,
+        "significant_alpha_05": true
+      },
+      "kruskal_score_by_decade": {
+        "statistic": 628.9545,
+        "p_value": 1.0963781341725878e-128,
+        "significant_alpha_05": true
+      },
+      "kruskal_score_by_season": {
+        "statistic": 3.4426,
+        "p_value": 0.3282873679624128,
+        "significant_alpha_05": false
+      },
+      "mannwhitney_multi_vs_narrow_genre": {
+        "multi_genre_median": 6.76,
+        "narrow_genre_median": 5.94,
+        "statistic": 46939109.0,
+        "p_value": 0.0,
+        "significant_alpha_05": true
+      },
+      "mannwhitney_mainstream_vs_hentai": {
+        "mainstream_median": 6.39,
+        "hentai_median": 6.24,
+        "statistic": 10584419.5,
+        "p_value": 6.115225921014761e-14,
+        "significant_alpha_05": true
+      }
+    },
+    "regression_results": {
+      "train_rows": 12384,
+      "test_rows": 3097,
+      "models": {
+        "naive_mean_baseline": {
+          "rmse": 0.971,
+          "mae": 0.7726,
+          "r2": -0.0
+        },
+        "ridge_regression": {
+          "rmse": 0.6756,
+          "mae": 0.5022,
+          "r2": 0.5158
+        },
+        "random_forest": {
+          "rmse": 0.6241,
+          "mae": 0.4601,
+          "r2": 0.5869
+        }
+      },
+      "top_feature_importances": [
+        {
+          "feature": "log_members",
+          "importance": 0.641
+        },
+        {
+          "feature": "genre_count",
+          "importance": 0.1001
+        },
+        {
+          "feature": "synopsis_word_count",
+          "importance": 0.0615
+        },
+        {
+          "feature": "log_episodes",
+          "importance": 0.0484
+        },
+        {
+          "feature": "start_year",
+          "importance": 0.0334
+        },
+        {
+          "feature": "genre_Drama",
+          "importance": 0.0265
+        },
+        {
+          "feature": "genre_Music",
+          "importance": 0.0259
+        },
+        {
+          "feature": "genre_Shounen",
+          "importance": 0.0177
+        },
+        {
+          "feature": "genre_Kids",
+          "importance": 0.0159
+        },
+        {
+          "feature": "genre_Fantasy",
+          "importance": 0.0071
+        }
+      ]
+    },
+    "clustering_results": {
+      "silhouette_by_k": {
+        "2": 0.3461,
+        "3": 0.3286,
+        "4": 0.2897,
+        "5": 0.2644,
+        "6": 0.2676
+      },
+      "optimal_silhouette_k": 2,
+      "selected_k": 4,
+      "pca_explained_variance_ratio": [
+        0.5628,
+        0.2101
+      ],
+      "cluster_profiles": [
+        {
+          "cluster_id": 0,
+          "count": 5535,
+          "share_pct": 35.45,
+          "mean_score": 5.499,
+          "median_members": 254.0,
+          "median_episodes": 1.0,
+          "mean_genre_count": 1.79
+        },
+        {
+          "cluster_id": 1,
+          "count": 3171,
+          "share_pct": 20.31,
+          "mean_score": 7.374,
+          "median_members": 54792.0,
+          "median_episodes": 12.0,
+          "mean_genre_count": 4.84
+        },
+        {
+          "cluster_id": 2,
+          "count": 4347,
+          "share_pct": 27.84,
+          "mean_score": 6.772,
+          "median_members": 4583.0,
+          "median_episodes": 1.0,
+          "mean_genre_count": 3.0
+        },
+        {
+          "cluster_id": 3,
+          "count": 2560,
+          "share_pct": 16.4,
+          "mean_score": 6.216,
+          "median_members": 831.5,
+          "median_episodes": 26.0,
+          "mean_genre_count": 2.58
+        }
+      ]
+    }
+  }
+}

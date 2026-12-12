@@ -1,0 +1,20 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Matplotlib local cache
+**/.mpl/
+
+# Office temporary lock files
+~$*.pptx
+~$*.xlsx
+~$*.docx
+
+# IDE settings
+.vscode/
+.idea/
