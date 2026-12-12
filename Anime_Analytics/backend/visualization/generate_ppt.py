@@ -280,67 +280,111 @@ def build_presentation(
     total_slides = 15
 
     # ------------------------------------------------------------------
-    # SLIDE 1: Cover Page (College, Name/Dept/Email, Title, Objective, Path)
+    # SLIDE 1: Personal Information Cover ONLY (Name, College, Email, Dept)
     # ------------------------------------------------------------------
     s1 = prs.slides.add_slide(blank_layout)
     _set_slide_bg(s1, NAVY)
     _add_rect(s1, 0, 0, 0.28, 7.5, CYAN, rounded=False)
     _add_rect(s1, 0.28, 0, 0.08, 7.5, INDIGO, rounded=False)
 
-    _add_rect(s1, 0.8, 0.5, 6.2, 0.4, DARK_CARD, line_color=CYAN)
+    _add_rect(s1, 1.15, 0.95, 11.0, 5.45, DARK_CARD, line_color=CYAN)
+    _add_rect(s1, 1.15, 0.95, 11.0, 0.1, CYAN, rounded=False)
+
     _add_textbox(
-        s1, 0.94, 0.56, 5.95, 0.28,
+        s1, 1.55, 1.28, 10.2, 0.35,
+        "STUDENT / PRESENTER INFORMATION",
+        font_size=12, bold=True, color=CYAN, align=PP_ALIGN.CENTER,
+    )
+    _add_textbox(
+        s1, 1.55, 1.65, 10.2, 0.6,
         college_name.upper(),
-        font_size=11, bold=True, color=CYAN,
+        font_size=22, bold=True, color=WHITE, align=PP_ALIGN.CENTER,
     )
 
-    _add_textbox(s1, 0.8, 1.08, 11.8, 0.8, "ANIME ANALYTICS", font_size=40, bold=True, color=WHITE)
-    _add_textbox(
-        s1, 0.8, 1.85, 11.8, 0.5,
-        "Complete Data Analysis, Statistical Modeling & Interactive BI Dashboard Report",
-        font_size=17, color=LIGHT_MUTED,
-    )
-
-    _add_rect(s1, 0.8, 2.58, 11.75, 4.25, DARK_CARD, line_color=RGBColor(51, 65, 85))
-    fields_s1 = [
-        (
-            "1. NAME, DEPARTMENT & EMAIL ID",
-            f"Name: {presenter_name}   |   Department: {department}\n"
-            f"Email ID: {email_id}   |   College: {college_name}",
-        ),
-        ("2. PROJECT TITLE", "Anime Analytics — Complete Data Analysis & Interactive Dashboard Development"),
-        (
-            "3. PROJECT OBJECTIVE",
-            "Analyze the anime industry catalog (19,311 raw records / 16,216 unique titles) to identify rating drivers, "
-            "audience engagement patterns, genre saturation vs. quality gaps, episode-format ROI, and actionable business "
-            "insights via Python analytics and an interactive HTML5/Chart.js dashboard.",
-        ),
-        (
-            "4. PROJECT DATASET PATH",
-            r"Raw Source: d:\project 1\datasets\animes.csv   |   Project Path: Anime_Analytics\backend\data\anime.csv",
-        ),
+    personal_rows = [
+        ("NAME", presenter_name),
+        ("DEPARTMENT", department),
+        ("COLLEGE", college_name),
+        ("EMAIL ID", email_id),
     ]
-    y_cursor = 2.75
-    for label, val in fields_s1:
-        _add_textbox(s1, 1.08, y_cursor, 11.2, 0.24, label, font_size=10, bold=True, color=CYAN)
-        _add_textbox(s1, 1.08, y_cursor + 0.24, 11.2, 0.64, val, font_size=12, bold=(label.startswith("2.")), color=WHITE)
-        y_cursor += 1.05 if "3." in label else 0.96
+    py = 2.55
+    for p_label, p_val in personal_rows:
+        _add_rect(s1, 1.85, py, 9.6, 0.82, RGBColor(15, 23, 42), line_color=RGBColor(51, 65, 85))
+        _add_textbox(s1, 2.1, py + 0.1, 2.3, 0.6, p_label, font_size=11.5, bold=True, color=CYAN)
+        _add_textbox(s1, 4.45, py + 0.1, 6.75, 0.6, p_val, font_size=15, bold=True, color=WHITE)
+        py += 0.94
 
     _add_textbox(
-        s1, 0.8, 7.05, 11.75, 0.3,
-        f"Slide 1 of {total_slides}  |  {college_name}  |  Python · Pandas · NumPy · SciPy · Matplotlib · Chart.js",
+        s1, 1.15, 6.95, 11.0, 0.3,
+        f"Slide 1 of {total_slides}",
         font_size=9.5, color=LIGHT_MUTED, align=PP_ALIGN.RIGHT,
     )
 
     # ------------------------------------------------------------------
-    # SLIDE 2: Executive Summary, Core KPIs & Business Objectives
+    # SLIDE 2: Project Details (Title, Objective, Dataset Path & Scope)
+    # ------------------------------------------------------------------
+    s2_proj = prs.slides.add_slide(blank_layout)
+    _add_header_footer(
+        s2_proj,
+        "Project Details & Dataset Overview",
+        "Project title, analytical objective, source dataset path, and technical stack",
+        2, total_slides,
+    )
+
+    _add_rect(s2_proj, 0.55, 1.35, 12.23, 1.18, NAVY, line_color=CYAN)
+    _add_textbox(s2_proj, 0.85, 1.48, 11.6, 0.28, "PROJECT TITLE", font_size=10, bold=True, color=CYAN)
+    _add_textbox(
+        s2_proj, 0.85, 1.78, 11.6, 0.58,
+        "ANIME ANALYTICS — Complete Industry Data Analysis & Interactive BI Dashboard Development",
+        font_size=20, bold=True, color=WHITE,
+    )
+
+    _add_rect(s2_proj, 0.55, 2.75, 12.23, 1.65, WHITE, line_color=BORDER)
+    _add_rect(s2_proj, 0.55, 2.75, 0.12, 1.65, BLUE, rounded=False)
+    _add_textbox(s2_proj, 0.85, 2.88, 11.6, 0.3, "PROJECT OBJECTIVE", font_size=11.5, bold=True, color=NAVY)
+    _add_textbox(
+        s2_proj, 0.85, 3.22, 11.6, 1.05,
+        "Analyze anime industry catalog data (19,311 raw records deduplicated to 16,216 unique titles across 43 genres) "
+        "to uncover critical rating drivers, audience engagement patterns, genre saturation vs. quality gaps, episode-format ROI, "
+        "and actionable business recommendations through a reproducible Python pipeline and an interactive HTML5/Chart.js dashboard.",
+        font_size=12.5, color=TEXT_DARK,
+    )
+
+    _add_rect(s2_proj, 0.55, 4.6, 6.45, 2.25, WHITE, line_color=BORDER)
+    _add_rect(s2_proj, 0.55, 4.6, 6.45, 0.08, EMERALD, rounded=False)
+    _add_textbox(s2_proj, 0.8, 4.78, 5.95, 0.3, "PROJECT DATASET PATH & SCHEMA", font_size=11.5, bold=True, color=NAVY)
+    _add_bullets(
+        s2_proj, 0.8, 5.15, 5.95, 1.6,
+        [
+            ("Raw Dataset:", r"d:\project 1\datasets\animes.csv"),
+            ("Project Copy:", r"Anime_Analytics\backend\data\anime.csv"),
+            ("Dimensions:", "19,311 raw rows (16,216 unique UIDs) x 12 columns (1917–2021)."),
+        ],
+        font_size=11,
+    )
+
+    _add_rect(s2_proj, 7.2, 4.6, 5.58, 2.25, WHITE, line_color=BORDER)
+    _add_rect(s2_proj, 7.2, 4.6, 5.58, 0.08, INDIGO, rounded=False)
+    _add_textbox(s2_proj, 7.45, 4.78, 5.1, 0.3, "TECHNOLOGY STACK & DELIVERABLES", font_size=11.5, bold=True, color=NAVY)
+    _add_bullets(
+        s2_proj, 7.45, 5.15, 5.1, 1.6,
+        [
+            ("Backend & ML:", "Python 3.15, Pandas, NumPy, SciPy, Matplotlib, Seaborn."),
+            ("Frontend BI:", "HTML5, CSS3, JavaScript, Chart.js 4.x (zero-server JSON/JS)."),
+            ("Documentation:", "Business docs, FRD/Architecture, Jupyter Notebook & 5 MD reports."),
+        ],
+        font_size=11,
+    )
+
+    # ------------------------------------------------------------------
+    # SLIDE 3: Executive Summary, Core KPIs & Business Objectives
     # ------------------------------------------------------------------
     s2 = prs.slides.add_slide(blank_layout)
     _add_header_footer(
         s2,
         "Executive Summary, Catalog KPIs & Business Objectives",
         "Industry domain goals paired with verified scale and quality metrics across 16,216 unique titles",
-        2, total_slides,
+        3, total_slides,
     )
     kpi_cards = [
         ("UNIQUE ANIME", f"{kpis['total_unique_anime']:,}", f"From {audit['raw_rows']:,} raw rows", BLUE),
@@ -372,14 +416,14 @@ def build_presentation(
     )
 
     # ------------------------------------------------------------------
-    # SLIDE 3: Business Problems, Question Categories & Architecture
+    # SLIDE 4: Business Problems, Question Categories & Architecture
     # ------------------------------------------------------------------
     s3 = prs.slides.add_slide(blank_layout)
     _add_header_footer(
         s3,
         "Business Problems, Question Framework & System Architecture",
         "6 industry pain points, 6 analytical categories, and decoupled 6-stage Python-to-Web pipeline",
-        3, total_slides,
+        4, total_slides,
     )
     stages = [
         ("1. Raw CSV", "anime.csv\n19,311 rows", BLUE),
@@ -429,14 +473,14 @@ def build_presentation(
     )
 
     # ------------------------------------------------------------------
-    # SLIDE 4: Data Cleaning & Before/After Audit
+    # SLIDE 5: Data Cleaning & Before/After Audit
     # ------------------------------------------------------------------
     s4 = prs.slides.add_slide(blank_layout)
     _add_header_footer(
         s4,
         "Data Cleaning & Quality Audit (Before vs. After)",
         "Deterministic UID deduplication and non-destructive missingness governance",
-        4, total_slides,
+        5, total_slides,
     )
     _add_styled_table(
         s4, 0.55, 1.35, 7.25, 5.5,
@@ -471,67 +515,39 @@ def build_presentation(
     )
 
     # ------------------------------------------------------------------
-    # SLIDE 5: Feature Engineering (Screenshot 1)
+    # SLIDE 6: Backend Pipeline & Feature Engineering (Screenshots 1 & 3)
     # ------------------------------------------------------------------
     s5 = prs.slides.add_slide(blank_layout)
     _add_header_footer(
         s5,
-        "Feature Engineering Implementation (Screenshot 1)",
-        "Constructing broadcast tiers, Bayesian weighted ratings, and strategic quadrants",
-        5, total_slides,
-    )
-    _add_rect(s5, 0.55, 1.35, 4.45, 5.5, WHITE, line_color=BORDER)
-    _add_textbox(s5, 0.78, 1.52, 4.0, 0.35, "Engineered Analytical Columns", font_size=14, bold=True, color=NAVY)
-    _add_bullets(
-        s5, 0.78, 1.96, 4.0, 4.7,
-        [
-            ("episode_tier:", "6 broadcast formats (Movie/Special, OVA/Short, 1-Cour, 2-Cour, Long, Mega-Series)."),
-            ("weighted_score:", "Bayesian rating WR = (v/(v+m))*R + (m/(v+m))*C (m=11,600) preventing low-sample outliers."),
-            ("strategic_quadrant:", "75th-percentile split into Blockbuster, Hidden Gem, Mainstream Polarizer, Long-Tail Niche."),
-            ("rank_divergence:", "popularity - ranked identifying cult classics vs. overhyped titles."),
-            ("synopsis_word_count:", "Text richness metric correlated with audience engagement."),
-        ],
-        font_size=11,
-    )
-    _add_rect(s5, 5.2, 1.35, 7.58, 5.5, DARK_CARD, line_color=CYAN)
-    _add_picture_fit(s5, screenshots[0], 5.3, 1.45, 7.38, 5.05)
-    _add_textbox(
-        s5, 5.3, 6.53, 7.38, 0.25,
-        "Screenshot 1: Anime_Analytics/backend/preprocessing/feature_engineering.py",
-        font_size=9.5, color=CYAN, align=PP_ALIGN.CENTER,
-    )
-
-    # ------------------------------------------------------------------
-    # SLIDE 6: Pipeline Orchestration (Screenshot 3)
-    # ------------------------------------------------------------------
-    s6 = prs.slides.add_slide(blank_layout)
-    _add_header_footer(
-        s6,
-        "Backend Pipeline Orchestrator (Screenshot 3)",
-        "Single-command execution in main.py connecting ETL, analytics, charts, and BI export",
+        "Backend Feature Engineering & Pipeline Orchestrator (Screenshots 1 & 3)",
+        "Constructing Bayesian ratings, strategic quadrants, and 6-stage automated execution",
         6, total_slides,
     )
-    _add_rect(s6, 0.55, 1.35, 7.58, 5.5, DARK_CARD, line_color=CYAN)
-    _add_picture_fit(s6, screenshots[2], 0.65, 1.45, 7.38, 5.05)
+    _add_rect(s5, 0.55, 1.32, 6.0, 3.85, DARK_CARD, line_color=CYAN)
+    _add_picture_fit(s5, screenshots[0], 0.65, 1.4, 5.8, 3.45)
     _add_textbox(
-        s6, 0.65, 6.53, 7.38, 0.25,
-        "Screenshot 3: Anime_Analytics/backend/main.py Orchestrator",
+        s5, 0.65, 4.88, 5.8, 0.24,
+        "Screenshot 1: backend/preprocessing/feature_engineering.py",
         font_size=9.5, color=CYAN, align=PP_ALIGN.CENTER,
     )
 
-    _add_rect(s6, 8.33, 1.35, 4.45, 5.5, WHITE, line_color=BORDER)
-    _add_textbox(s6, 8.55, 1.52, 4.0, 0.35, "6-Stage Execution Flow", font_size=14, bold=True, color=NAVY)
+    _add_rect(s5, 6.78, 1.32, 6.0, 3.85, DARK_CARD, line_color=CYAN)
+    _add_picture_fit(s5, screenshots[2], 6.88, 1.4, 5.8, 3.45)
+    _add_textbox(
+        s5, 6.88, 4.88, 5.8, 0.24,
+        "Screenshot 3: backend/main.py Pipeline Orchestrator",
+        font_size=9.5, color=CYAN, align=PP_ALIGN.CENTER,
+    )
+
+    _add_rect(s5, 0.55, 5.3, 12.23, 1.56, WHITE, line_color=BORDER)
     _add_bullets(
-        s6, 8.55, 1.98, 4.0, 4.6,
+        s5, 0.78, 5.4, 11.75, 1.38,
         [
-            ("1. Clean:", "anime.csv -> cleaned_anime.csv + cleaning_audit.json."),
-            ("2. Transform:", "Temporal parsing & anime_genres_exploded.csv."),
-            ("3. Engineer:", "Tiers, weighted score & quadrants -> engineered_anime.csv."),
-            ("4. Analyze:", "Descriptive, diagnostic & ML -> analysis_results.json."),
-            ("5. Visualize:", "8 PNG charts saved to frontend/assets/charts/."),
-            ("6. Export:", "Writes dashboard_data.json & dashboard_data.js."),
+            ("Engineered Features:", "episode_tier (6 broadcast formats), Bayesian weighted_score (m=11,600), strategic_quadrant (Q75 cutoffs), rank_divergence, and synopsis_word_count."),
+            ("6-Stage Orchestration (main.py):", "Clean -> Transform & Explode Genres -> Engineer Features -> Run Descriptive/Diagnostic/Statistical ML -> Generate 8 PNGs -> Export dashboard_data.json & .js."),
         ],
-        font_size=11,
+        font_size=10.8,
     )
 
     # ------------------------------------------------------------------
